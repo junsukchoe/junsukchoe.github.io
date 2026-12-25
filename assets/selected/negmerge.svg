@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="630" viewBox="0 0 480 210">
+  <title>NegMerge with three runs, three weights and a subtraction scale of one</title>
+  <desc>Read down each signpost. Positive and negative changes conflict in the middle, so it contributes zero. The other two averages are subtracted.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e07950"/><stop offset="1" stop-color="#fff0b6"/></linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <g id="fir">
+      <path fill="#143545" d="M0 0L-9 21l4-1-9 15 6-2-11 18 7-3-12 21h20v13h7V69h19L11 49l7 3L7 32l6 3L4 20l4 1Z"/>
+      <path fill="#286056" d="M0 0v69h22L11 49l7 3L7 32l6 3L4 20l4 1Z"/>
+    </g>
+    <g id="post">
+      <path fill="#502e2b" d="M-8 147V22L-3 16H5l5 6v125Z"/>
+      <path fill="#c08144" d="M-8 147V22L-3 16H3v131Z"/>
+      <path fill="#f7c873" d="M-8 22l5-6h6l-4 6Z"/>
+      <path fill="#442b29" d="M-8 59h16v8l-16-4ZM-8 91h16v8l-16-4ZM-8 123h16v9l-16-5Z"/>
+      <path stroke="#92502f" d="M-5 142v-11m4 4v10"/>
+    </g>
+    <g id="board">
+      <path fill="#4d3531" d="M-42-11H27L44 3 27 17H-42Z"/>
+      <path fill="currentColor" stroke="#6a3c2d" stroke-width="1.4" d="M-42-14H27L44 0 27 14H-42Z"/>
+      <path fill="#ffe7ae" opacity=".65" d="M-41-13H27L42 0 26-10H-41Z"/>
+      <path fill="#3c2a29" opacity=".24" d="M-41 13H27L39 3 26 10H-41ZM-40-8l20 1-20 1ZM-41 6l12 1-12 1ZM12 8l17-3-5 3z"/>
+      <circle cx="-34" cy="0" r="2.6" fill="#3c3030"/><circle cx="-34.5" cy="-.6" r="1" fill="#f1c887"/>
+    </g>
+    <g id="pos"><use href="#board" color="#126479"/></g>
+    <g id="neg"><use href="#board" transform="scale(-1 1)" color="#b94124"/></g>
+    <g id="row">
+      <path fill="#45322b" d="M11-12H89V14H11Z"/>
+      <path fill="#ffda8c" d="M11-14H89V11H11Z"/>
+      <path fill="#cf8d4d" d="M11-13h78v2H11zM11 10h78v2H11z"/>
+    </g>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+      .number{font-size:22px;fill:#fff9db;text-anchor:middle}
+      .name{font-size:18px;text-anchor:middle;fill:#382a2a}
+      .label{font-size:18px;fill:#f1edda}
+    </style>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v130H0z"/>
+  <circle fill="#fff3c5" cx="329" cy="34" r="24"/>
+  <path fill="#ffedc8" d="M-2 18l16-2q7-10 18-7 9-12 20 1 10-1 12 4l20 4zM236 27l27-4q8-7 17-3 6-6 13 1l26 6zM335 15l20-3q11-10 24-6 8-6 18 1l28 8z"/>
+  <path fill="none" stroke="#33404a" stroke-width="1.5" d="M167 9q5-1 8 3 4-5 9-4m3 7q4-1 6 3 3-4 7-4m8-10 5 3 5-4"/>
+  <path fill="#81a2af" d="M0 54L47 36l41 26 46-26 35 29 57-45 61 39 62-25 19 11 48-28 64 48v75H0Z"/>
+  <path fill="#426b83" d="M0 74l43-31 26 30 65-37-10 37 102-53-41 55 63-22 52 29 52-46-9 20 73-39-24 46 43-12 45 14v66H0Z"/>
+  <path fill="#fff0c6" d="M192 47l34-27 38 24-33-12 5 11-14-11-12 17 3-13ZM388 34l28-17 33 25-28-14-3 8-4-11-11 14 1-10Z"/>
+  <path fill="#315660" d="M0 63l111 21 72-18 68 32 75-23 59 19 95-51v94H0Z"/>
+  <path fill="#418075" d="M0 96l108-12 62 23 112-2 72-22 126 12v53H0Z"/>
+  <path fill="#c4813d" d="M0 110q127 21 238-2l100-12 142 26v25H0Z"/>
+  <path fill="#fdd48e" d="M220 148l45-21q29-7 57-10 38-6-2-12l14-4q49 12-5 21l-29 6-22 20z"/>
+  <path fill="#255051" d="M0 130l79-21 168 39H0ZM480 97l-199 51h199z"/>
+  <use href="#fir" transform="translate(4 24) scale(1.65)"/>
+  <use href="#fir" transform="translate(25 63) scale(1.1)"/>
+  <use href="#fir" transform="translate(97 77) scale(.95)"/>
+  <use href="#fir" transform="translate(214 89) scale(.8)"/>
+  <use href="#fir" transform="translate(335 72) scale(.92)"/>
+  <use href="#fir" transform="translate(468 24) scale(1.7)"/>
+  <use href="#fir" transform="translate(444 72) scale(1.1)"/>
+  <g>
+    <use href="#post" x="50"/><use href="#post" x="156"/><use href="#post" x="270"/><use href="#post" x="384"/>
+    <g transform="translate(0 41)">
+      <use href="#row"/><use href="#pos" x="156"/><use href="#pos" x="270"/><use href="#neg" x="384"/>
+      <text class="name" x="50" y="5">Run 1</text>
+      <text class="number" x="153" y="7">+1</text><text class="number" x="267" y="7">+2</text><text class="number" x="387" y="7">−2</text>
+    </g>
+    <g transform="translate(0 76)">
+      <use href="#row"/><use href="#pos" x="156"/><use href="#neg" x="270"/><use href="#neg" x="384"/>
+      <text class="name" x="50" y="5">Run 2</text>
+      <text class="number" x="153" y="7">+3</text><text class="number" x="273" y="7">−1</text><text class="number" x="387" y="7">−3</text>
+    </g>
+    <g transform="translate(0 111)">
+      <use href="#row"/><use href="#pos" x="156"/><use href="#pos" x="270"/><use href="#neg" x="384"/>
+      <text class="name" x="50" y="5">Run 3</text>
+      <text class="number" x="153" y="7">+2</text><text class="number" x="267" y="7">+2</text><text class="number" x="387" y="7">−4</text>
+    </g>
+  </g>
+  <path fill="#122f41" d="M0 132l60 3 48 5 63-5 48 11L0 150ZM482 126l-69 11-37-1-51 10H480Z"/>
+  <path fill="#f8b045" d="M20 138l6-4-2 5zM28 141l7-5-1 4zM95 144l9-5-2 5zM401 142l5-4 1 5zM455 141l4-5 2 4z"/>
+  <rect width="480" height="146" filter="url(#grain)" opacity=".55" style="mix-blend-mode:soft-light"/>
+  <rect width="480" height="146" filter="url(#grain)" opacity=".13" style="mix-blend-mode:multiply"/>
+  <path fill="#143348" d="M0 145h480v65H0Z"/>
+  <path stroke="#456170" d="M12 177H468"/>
+  <g class="label"><text x="19" y="168">Merged</text><text x="19" y="200" fill="#ffda82">Update</text></g>
+  <g font-size="22" text-anchor="middle">
+    <g fill="#fff8e2"><text x="156" y="169">+2</text><text x="270" y="169">0</text><text x="384" y="169">−3</text></g>
+    <g fill="#ffda82"><text x="156" y="201">−2</text><text x="270" y="201">0</text><text x="384" y="201">+3</text></g>
+  </g>
+</svg>

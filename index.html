@@ -21,8 +21,12 @@
     <link rel="apple-touch-icon" href="assets/sogang-favicon-large.png">
     <link rel="preload" href="assets/fonts/SiteSerif-Semibold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/SiteSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=academic79">
-    <script src="script.js?v=23" defer></script>
+    <link rel="stylesheet" href="styles.css?v=top1">
+    <script src="script.js?v=visits1" defer></script>
+    <link rel="stylesheet" href="papers.css?v=feature4">
+    <link rel="stylesheet" href="original-type.css">
+    <link rel="stylesheet" href="original-spacing.css">
+    <script src="papers.js?v=4" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -66,10 +70,13 @@
   <body>
     <a class="skip-link" href="#top">Skip to main content</a>
     <header class="site-header">
-      <div class="header-identity">
-        <a class="brand" href="#top">Junsuk Choe</a>
-        <span>Multimodal AI Lab (MAIL)</span>
-      </div>
+      <a class="header-identity" href="#top">
+        <svg viewBox="0 0 54 40" width="44" height="34" aria-hidden="true">
+          <path fill="currentColor" fill-rule="evenodd" d="M1 3h52v34h-6V22a8.5 8.5 0 0 0-17 0v15h-6V22a8.5 8.5 0 0 0-17 0v15H1zM27 7a3.5 3.5 0 1 0 .01 7A3.5 3.5 0 0 0 27 7Z"/>
+        </svg>
+        <span class="brand">Junsuk Choe</span>
+        <span class="lab-name">Multimodal AI Lab (MAIL)</span>
+      </a>
       <nav class="nav" aria-label="Primary navigation">
         <a href="#news">News</a>
         <a href="#research">Research</a>
@@ -83,54 +90,78 @@
 
     <main id="top">
       <section class="hero">
-        <aside class="hero-aside" aria-label="Profile photo and shortcuts">
+        <div class="profile-main">
+          <hgroup class="profile-heading">
+            <h1>Junsuk Choe <span lang="ko">최준석</span></h1>
+            <p class="tagline">Multimodal learning and robotics</p>
+          </hgroup>
+          <div class="profile-resources">
+            <p class="affiliation">
+              Associate Professor,
+              <a href="https://computing.sogang.ac.kr/en/education/undergraduate/computer-science" target="_blank" rel="noreferrer">Department of <span class="keep">Computer Science</span> <span class="keep">and Engineering</span></a>,
+              <a href="https://wwwe.sogang.ac.kr" target="_blank" rel="noreferrer">Sogang&nbsp;University</a>
+            </p>
+            <div class="profile-links" aria-label="Profile links">
+              <a href="https://scholar.google.com/citations?user=1H2H7XAAAAAJ&hl=en" target="_blank" rel="noreferrer">Scholar</a>
+              <a href="CV_JunsukChoe.pdf" target="_blank" rel="noreferrer">CV</a>
+              <a href="https://calendar.google.com/calendar/embed?src=jschoe.cs%40gmail.com&amp;ctz=Asia%2FSeoul&amp;mode=WEEK" target="_blank" rel="noreferrer">Calendar</a>
+              <a href="https://www.linkedin.com/in/junsukchoe/" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+          <p class="lead">
+            Before joining Sogang in fall 2021, I spent two wonderful years at <a href="https://naver-career.github.io/kr/service/clova/naver-ai-lab/" target="_blank" rel="noreferrer">NAVER&nbsp;AI&nbsp;Lab</a>
+            as a research intern and then a research scientist.
+            I earned my B.S.&nbsp;(2013) and Ph.D.&nbsp;(2020) at <span class="keep">Yonsei University</span>,
+            where <a href="https://kaist-cvml.github.io/index.html" target="_blank" rel="noreferrer">Prof.&nbsp;Hyunjung&nbsp;Shim</a> supervised my doctoral research.
+          </p>
+        </div>
+        <aside class="hero-aside" aria-label="Profile photo and contact information">
           <figure class="profile-photo">
             <picture>
-              <!-- sizes run ~1.3x the box width because .profile-photo img is scaled up 1.3x -->
-              <source type="image/webp" srcset="assets/profile-480.webp 480w, assets/profile-768.webp 768w" sizes="(max-width: 680px) 172px, (max-width: 980px) 312px, 416px">
+              <source type="image/webp" srcset="assets/profile-480.webp 480w, assets/profile-768.webp 768w" sizes="(max-width: 740px) 174px, (max-width: 1119px) 340px, 400px">
               <img src="assets/DF97E511-BB98-41DF-A3A8-4547CD93DAF7_1_105_c.jpeg" alt="Junsuk Choe" width="768" height="1024" decoding="async" fetchpriority="high">
             </picture>
           </figure>
+          <address class="contact">
+            <a href="mailto:jschoe.cs@gmail.com">jschoe.cs@gmail.com</a>
+            <span>Office: AS-913</span> <span>Phone: +82-2-705-8495</span>
+          </address>
         </aside>
-        <div class="profile-main">
-          <p class="role">Associate Professor</p>
-          <h1>Junsuk Choe</h1>
-          <p class="tagline">Multimodal AI for Intelligent Systems</p>
-          <p class="affiliation">
-            <a href="https://computing.sogang.ac.kr/en/education/undergraduate/computer-science" target="_blank" rel="noreferrer">Department of Computer Science and Engineering</a>,
-            <a href="https://wwwe.sogang.ac.kr" target="_blank" rel="noreferrer">Sogang University</a>
-          </p>
-          <p class="contact">Office: AS-913, Phone: +82-2-705-8495</p>
-          <div class="profile-links" aria-label="Profile links">
-            <a href="mailto:jschoe.cs@gmail.com">Email</a>
-            <a href="https://scholar.google.com/citations?user=1H2H7XAAAAAJ&hl=en" target="_blank" rel="noreferrer">Scholar</a>
-            <a href="CV_JunsukChoe.pdf" target="_blank" rel="noreferrer">CV</a>
-            <a href="https://calendar.google.com/calendar/embed?src=jschoe.cs%40gmail.com&amp;ctz=Asia%2FSeoul&amp;mode=WEEK" target="_blank" rel="noreferrer">Calendar</a>
-            <a href="https://www.linkedin.com/in/junsukchoe/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <aside id="recruitment" class="hero-status" aria-label="Prospective students">
+          <div>
+            <p><strong>Recruitment for 2027 is closed.</strong></p>
+            <p>Outstanding candidates in either area <span class="keep">may <a href="mailto:jschoe.cs@gmail.com">email me</a>.</span></p>
           </div>
-          <p class="lead">
-            I am an associate professor in the Department of Computer Science and Engineering at Sogang University.
-            Before joining Sogang University in Fall 2021, I spent two wonderful years as a Research Intern and then
-            a Research Scientist at <a href="https://naver-career.github.io/kr/service/clova/naver-ai-lab/" target="_blank" rel="noreferrer">NAVER AI Lab</a>.
-            I received my Ph.D. from Yonsei University in 2020 under the
-            supervision of <a href="https://kaist-cvml.github.io/index.html" target="_blank" rel="noreferrer">Prof. Hyunjung Shim</a>,
-            and my B.S. from Yonsei University in 2013.
-          </p>
-          <div class="hero-status" aria-label="Recruiting information">
-            <div class="recruiting-summary">
-              <p class="recruiting-eyebrow">Prospective Students</p>
-              <p><strong>Recruitment for 2027 is closed</strong></p>
-            </div>
-            <div class="recruiting-details">
-              <p>We are not actively recruiting, but outstanding candidates interested in the following are still welcome to reach out:</p>
-              <ul class="recruiting-topics">
-                <li>Scalable Oversight</li>
-                <li>VLMs as Robot Policies, Directly or Through Code</li>
-              </ul>
-              <a href="mailto:jschoe.cs@gmail.com">Get in touch by email <span aria-hidden="true">→</span></a>
-            </div>
+          <ul>
+            <li>Scalable oversight</li>
+            <li>VLMs for robot control, directly or via code</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="selected-papers" class="section section-grid showcase" aria-labelledby="showcase-title" aria-roledescription="carousel" hidden>
+        <div class="section-heading showcase-rail">
+          <h2 id="showcase-title">Selected Papers</h2>
+          <div class="paper-controls">
+            <button type="button" data-step="-1" aria-label="Previous paper" aria-controls="paper-slides">
+              <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>
+            </button>
+            <span class="paper-position" aria-hidden="true"></span>
+            <button type="button" data-step="1" aria-label="Next paper" aria-controls="paper-slides">
+              <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+            </button>
           </div>
+          <span class="paper-announcement" aria-live="polite" aria-atomic="true"></span>
         </div>
+        <div id="paper-slides"></div>
+        <dialog class="paper-zoom" aria-labelledby="paper-zoom-title">
+          <div class="zoom-interior">
+            <button type="button" class="paper-close" aria-label="Close paper details" autofocus>
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+            <div class="zoom-content"></div>
+          </div>
+        </dialog>
       </section>
 
       <section id="news" class="section section-grid">
@@ -139,28 +170,24 @@
         </div>
         <div>
         <ol class="timeline" id="news-timeline">
-          <li><time datetime="2026-09">26.09</time><span>One paper accepted to AACL-IJCNLP 2026.</span></li>
-          <li><time datetime="2026-08">26.08-26.11</time><span>Minyoung visits Johns Hopkins University as a visiting researcher, hosted by <a href="https://j-min.io/" target="_blank" rel="noreferrer">Prof. Jaemin Cho</a>.</span></li>
-          <li><time datetime="2026-08">26.08-26.11</time><span>Jimin visits the University of British Columbia as a visiting researcher, hosted by <a href="https://www.cs.ubc.ca/people/cristina-conati" target="_blank" rel="noreferrer">Prof. Cristina Conati</a>.</span></li>
-          <li><time datetime="2026-05">26.05</time><span>Three papers accepted to ICML 2026 workshops.</span></li>
-          <li><time datetime="2026-03">26.03</time><span>One paper accepted to ICPR 2026.</span></li>
-          <li><time datetime="2026-03">26.03</time><span>One paper accepted to the Findings track of CVPR 2026.</span></li>
-          <li><time datetime="2026-01">26.01</time><span>Two papers accepted to ICLR 2026.</span></li>
-          <li><time datetime="2025-12">25.12</time><span>We have 9 papers: 1 AAAI, 1 ICML, 1 COLM, 1 NeurIPS, 4 Pattern Recognition Letters, and 1 Neurocomputing.</span></li>
+          <li><time datetime="2026-12">26.12</time><span>In 2026, we had 9 papers accepted by <span class="keep">ICLR (2)</span>, <span class="keep">CVPR Findings (1)</span>, <span class="keep">ICPR (1)</span>, <span class="keep">AACL-IJCNLP (1)</span>, <span style="display: inline-block">and workshops at <span class="keep">ICLR (1)</span> and <span class="keep">ICML (3)</span>.</span></span></li>
+          <li><time datetime="2026-08">26.08-26.11</time><span>Minyoung visited <span class="keep">Johns Hopkins</span> University as a visiting researcher, <span class="host">hosted by <a href="https://j-min.io/" target="_blank" rel="noreferrer">Prof. Jaemin Cho</a></span>.</span></li>
+          <li><time datetime="2026-08">26.08-26.11</time><span>Jimin visited the University of <span class="keep">British Columbia</span> as a visiting researcher, <span class="host">hosted by <a href="https://www.cs.ubc.ca/people/cristina-conati" target="_blank" rel="noreferrer">Prof. Cristina Conati</a></span>.</span></li>
+          <li><time datetime="2025-12">25.12</time><span>In 2025, we had 10 papers accepted by <span class="keep">AAAI (1)</span>, <span class="keep">ICML (1)</span>, <span class="keep">COLM (1)</span>, <span class="keep">NeurIPS (1)</span>, <span style="display: inline-block"><span class="keep">Pattern Recognition Letters (4)</span>, <span class="keep">Neurocomputing (1)</span>, <span class="keep">and a workshop at ICCV (1)</span>.</span></span></li>
           <li><time datetime="2025-09">25.09</time><span>Promoted to Associate Professor at Sogang University. Thanks to all my students, colleagues, and collaborators for their support.</span></li>
           <li><time datetime="2025-09">25.09-26.02</time><span>Yeji joined NAVER AI Lab as a research intern.</span></li>
           <li><time datetime="2025-08">25.08</time><span>Granted the <span lang="ko">생성AI 선도인재양성사업</span> as Co-PI, led by NC AI and funded by IITP, and the <span lang="ko">독자 AI 파운데이션 모델 프로젝트</span> as Co-PI, led by Upstage and funded by NIPA/NIA/IITP.</span></li>
-          <li><time datetime="2025-05">25.05-25.07</time><span>Dongjun visited the University of Tübingen as a visiting researcher, hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a>.</span></li>
-          <li><time datetime="2025-01">25.01-25.02</time><span>Minyoung, Yeji, and Yejin visited the University of Tübingen as visiting researchers, hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a>.</span></li>
-          <li><time datetime="2024-10">24.10-25.04</time><span>Hyo Seo visited Michigan State University as a visiting researcher, hosted by <a href="https://lsjxjtu.github.io/" target="_blank" rel="noreferrer">Prof. Sijia Liu</a>.</span></li>
+          <li><time datetime="2025-05">25.05-25.07</time><span>Dongjun visited the University of Tübingen as a visiting researcher, <span class="host">hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a></span>.</span></li>
+          <li><time datetime="2025-01">25.01-25.02</time><span>Minyoung, Yeji, and Yejin visited the University of Tübingen as visiting researchers, <span class="host">hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a></span>.</span></li>
+          <li><time datetime="2024-10">24.10-25.04</time><span>Hyo Seo visited Michigan State University as a visiting researcher, <span class="host">hosted by <a href="https://lsjxjtu.github.io/" target="_blank" rel="noreferrer">Prof. Sijia Liu</a></span>.</span></li>
           <li><time datetime="2024-09">24.09</time><span>Granted the Global Humanities and Social Convergence Research Program (1.8B KRW) as Co-PI from NRF Korea, led by <a href="https://jdasam.github.io/" target="_blank" rel="noreferrer">Prof. Dasaem Jeong</a>.</span></li>
           <li><time datetime="2024-09">24.09-25.02</time><span>Dongjun participated in the IITP AI Intensive Education Program at Carnegie Mellon University.</span></li>
           <li><time datetime="2024-04">24.04</time><span>Granted the Outstanding Young Scientist Grant (913M KRW) as PI from NRF Korea, with <a href="https://sites.google.com/view/buru-chang" target="_blank" rel="noreferrer">Prof. Buru Chang</a> as Co-PI.</span></li>
-          <li><time datetime="2023-07">23.07-23.08</time><span>Minyoung and Hyo Seo visited the University of Tübingen as visiting researchers, hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a> and <a href="https://www.eml-munich.de/" target="_blank" rel="noreferrer">Prof. Zeynep Akata</a>.</span></li>
+          <li><time datetime="2023-07">23.07-23.08</time><span>Minyoung and Hyo Seo visited the University of Tübingen as visiting researchers, <span class="host">hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a></span> and <a href="https://www.eml-munich.de/" target="_blank" rel="noreferrer">Prof. Zeynep Akata</a>.</span></li>
           <li><time datetime="2021-09">21.09</time><span>Joined the Department of Computer Science and Engineering at Sogang University as Assistant Professor.</span></li>
           <li><time datetime="2020-05">20.05</time><span>Defended Ph.D. thesis and joined NAVER AI Lab as Research Scientist.</span></li>
         </ol>
-        <button type="button" class="toggle-list" id="news-toggle" aria-expanded="false">Show all news</button>
+        <button type="button" class="toggle-list" id="news-toggle" aria-controls="news-timeline" hidden aria-expanded="false">Show all news</button>
         </div>
       </section>
 
@@ -170,46 +197,37 @@
         </div>
         <div>
           <p class="section-lead">
-            My research centers on large multimodal foundation models, from vision-language and video-language
-            models to agents that plan and act in digital and physical environments. The goal is to make these
-            models sustainable to maintain and reliable to deploy without costly retraining. I pursue it along
-            four directions.
+            I study how to adapt multimodal models to new tasks without costly retraining
+            and how to verify what they say and do.
           </p>
           <div class="research-grid">
             <article>
               <h3>Unlearning and Continual Learning</h3>
               <p>
-                I develop methods for changing what a large model already knows, removing facts it
-                should forget and absorbing skills it lacks. A growing focus is on structures that
-                keep knowledge localized and composable rather than entangled, so that editing a
-                model becomes a matter of adding or detaching components.
+                I study how to divide a model’s knowledge into modules.
+                Changing one module could let us add a skill or remove a fact without affecting the others.
               </p>
             </article>
             <article>
-              <h3>Faithful Outputs and Scalable Oversight</h3>
+              <h3>Reliability and Scalable Oversight</h3>
               <p>
-                I study how to keep multimodal outputs grounded in the intended evidence, addressing
-                hallucination and cross-modal imbalance as inputs grow richer. Building on this, I develop methods for
-                verifying what AI systems produce, so their outputs can be checked reliably even
-                where direct human review does not scale.
+                I study whether multimodal models ground their answers in visual evidence,
+                how to estimate uncertainty in their predictions, and how to verify their outputs at scale.
               </p>
             </article>
             <article>
               <h3>Efficient Inference</h3>
               <p>
-                I design inference-time compression, such as key-value cache compression and
-                quantization, for ever longer and more composite inputs. Techniques that work on
-                simple inputs often break down on long or multi-image ones, so I aim for compression
-                that scales with input complexity and keeps large models practical to serve.
+                The key–value cache grows as a model processes more text and images.
+                I study how to compress and quantize it without losing important details.
               </p>
             </article>
             <article>
               <h3>Agentic and Embodied AI</h3>
               <p>
-                As foundation models move from perception to action, I study how they can plan, use
-                tools, and act reliably. Beyond digital agents that carry out multi-step tasks, I
-                focus on general-purpose VLMs as robot policies, acting directly or writing code
-                that controls the robot, and on keeping them reliable over time.
+                I study how <span class="keep">general-purpose</span> VLMs control robots.
+                Can they follow a <a href="https://arxiv.org/abs/2612.08887" target="_blank" rel="noreferrer" aria-label="Human demonstration (DemoShift-Bench paper)">human demonstration</a> in a new setting?
+                Can they write code that reacts as the scene changes?
               </p>
             </article>
           </div>
@@ -226,34 +244,83 @@
               <h3>Current Members</h3>
               <span>7</span>
             </div>
-            <h4 class="roster-subhead">PhD Students <span>3</span></h4>
+            <h4 class="roster-subhead">PhD students <span>3</span></h4>
             <ul class="roster-list">
-              <li><a href="https://dongjunhwang.github.io" target="_blank" rel="noreferrer">Dongjun Hwang</a><div class="roster-meta"><div class="period-list"><span>PhD 24.03-</span><span>MS 22.03-24.02</span><span>Intern 21.09-22.02</span></div><div class="person-badges"><span class="person-highlight">AI Seoul Tech Scholarship (PhD)</span><span class="person-highlight">NRF Scholarship (PhD)</span><span class="person-highlight">Smilegate DHE Scholarship (MS)</span></div><span>BS CSE, Sogang Univ.</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.05-25.07)</span><span class="person-activity">CMU IITP AI Education Program (24.09-25.02)</span><span><strong>Research:</strong> Code as policies for robots</span></div></li>
-              <li><a href="https://mymy-young.github.io/" target="_blank" rel="noreferrer">Minyoung Lee</a><div class="roster-meta"><div class="period-list"><span>PhD 25.03-</span><span>MS 23.03-25.02</span><span>Intern 22.03-23.02</span></div><div class="person-badges"><span class="person-highlight">AI Seoul Tech Scholarship (PhD)</span><span class="person-highlight">Smilegate DHE Scholarship (MS)</span></div><span>BS CSE, Sogang Univ.</span><span class="person-activity">Visiting Researcher, Johns Hopkins Univ. (26.08-26.11)</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.01-25.02, 23.07-23.08)</span><span><strong>Research:</strong> Robot policies from human demos</span></div></li>
-              <li><a href="https://yejipark-m.github.io" target="_blank" rel="noreferrer">Yeji Park</a><div class="roster-meta"><div class="period-list"><span>Integrated MS-PhD 23.03-</span><span>Intern 22.10-23.02</span></div><div class="person-badges"><span class="person-highlight">Hyundai Motor Chung Mong-Koo Scholarship</span></div><span>BE Econ, BS Math, Sogang Univ.</span><span class="person-activity">Visiting Researcher, Princeton Univ. (27.03-27.07)</span><span class="person-activity">Research Intern, NAVER AI Lab (25.09-26.02)</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.01-25.02)</span><span><strong>Research:</strong> Grounded multimodal LLMs</span></div></li>
+              <li><a href="https://dongjunhwang.github.io" target="_blank" rel="noreferrer">Dongjun Hwang</a><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>Code as policies for robots</span>
+                  <div class="person-badges"><span class="person-highlight">AI Seoul Tech Scholarship (PhD)</span><span class="person-highlight">NRF Scholarship (PhD)</span><span class="person-highlight">Smilegate DHE Scholarship (MS)</span></div><span>BS CSE, <span class="keep">Sogang Univ.</span></span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.05-25.07)</span><span class="person-activity">CMU IITP AI Education Program (24.09-25.02)</span>
+                  <div class="period-list"><span>PhD 24.03–</span><span>MS 22.03–24.02</span><span>Intern 21.09–22.02</span></div>
+                </div></li>
+              <li><a href="https://mymy-young.github.io/" target="_blank" rel="noreferrer">Minyoung Lee</a><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>Robot policies from human demos</span>
+                  <div class="person-badges"><span class="person-highlight">AI Seoul Tech Scholarship (PhD)</span><span class="person-highlight">Smilegate DHE Scholarship (MS)</span></div><span>BS CSE, <span class="keep">Sogang Univ.</span></span><span class="person-activity">Visiting Researcher, Johns Hopkins Univ. (26.08-26.11)</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.01-25.02, 23.07-23.08)</span>
+                  <div class="period-list"><span>PhD 25.03–</span><span>MS 23.03–25.02</span><span>Intern 22.03–23.02</span></div>
+                </div></li>
+              <li><a href="https://yejipark-m.github.io" target="_blank" rel="noreferrer">Yeji Park</a><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>Grounded multimodal LLMs</span>
+                  <div class="person-badges"><span class="person-highlight">Hyundai Motor Chung Mong-Koo Scholarship</span></div><span>BE Econ, BS Math, <span class="keep">Sogang Univ.</span></span><span class="person-activity">Visiting Researcher, Princeton Univ. (27.03-27.07)</span><span class="person-activity">Research Intern, NAVER AI Lab (25.09-26.02)</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.01-25.02)</span>
+                  <div class="period-list"><span>Integrated MS-PhD 23.03–</span><span>Intern 22.10–23.02</span></div>
+                </div></li>
             </ul>
-            <h4 class="roster-subhead">MS Students <span>2</span></h4>
+            <h4 class="roster-subhead">MS students <span>2</span></h4>
             <ul class="roster-list">
-              <li><a href="https://sites.google.com/view/jimin-hong?usp=sharing" target="_blank" rel="noreferrer">Jimin Hong</a><div class="roster-meta"><div class="period-list"><span>MS 26.03-</span><span>Intern 25.03-26.02</span></div><span>BS CSE, Sogang Univ.</span><span class="person-activity">Visiting Researcher, Univ. of British Columbia (26.08-26.11)</span><span><strong>Research:</strong> MLLM KV compression</span></div></li>
-              <li>Seungjun Ha<div class="roster-meta"><div class="period-list"><span>MS 26.09-</span><span>Intern 26.02-26.08</span></div><div class="person-badges"><span class="person-highlight">Sogang Albatross Fellowship</span></div><span>BS CSE, Sogang Univ.</span><span><strong>Research:</strong> Egocentric vision</span></div></li>
+              <li><a href="https://sites.google.com/view/jimin-hong?usp=sharing" target="_blank" rel="noreferrer">Jimin Hong</a><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>MLLM KV compression</span>
+                  <span>BS CSE, <span class="keep">Sogang Univ.</span></span><span class="person-activity">Visiting Researcher, Univ. of British Columbia (26.08-26.11)</span>
+                  <div class="period-list"><span>MS 26.03–</span><span>Intern 25.03–26.02</span></div>
+                </div></li>
+              <li><span class="member-name">Seungjun Ha</span><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>Egocentric vision</span>
+                  <div class="person-badges"><span class="person-highlight">Sogang Albatross Fellowship</span></div><span>BS CSE, <span class="keep">Sogang Univ.</span></span>
+                  <div class="period-list"><span>MS 26.09–</span><span>Intern 26.02–26.08</span></div>
+                </div></li>
             </ul>
-            <h4 class="roster-subhead">Undergraduate Interns <span>2</span></h4>
+            <h4 class="roster-subhead">Undergraduate interns <span>2</span></h4>
             <ul class="roster-list">
-              <li>Jihong Park<div class="roster-meta"><div class="period-list"><span>Intern 26.01-</span></div><span>BS ME, Sogang Univ., exp. 27.08</span><span><strong>Research:</strong> KV cache quantization</span></div></li>
-              <li>Seungjoo Lee<div class="roster-meta"><div class="period-list"><span>Intern 26.08-</span></div><span>BAS Art &amp; Tech, Sogang Univ., exp. 28.02</span><span><strong>Research:</strong> Exploring</span></div></li>
+              <li><span class="member-name">Jihong Park</span><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>KV cache quantization</span>
+                  <span class="degree">BS ME, <span class="keep">Sogang Univ., exp. 27.08</span></span>
+                  <div class="period-list"><span>Intern 26.01–</span></div>
+                </div></li>
+              <li><span class="member-name">Seungjoo Lee</span><div class="roster-meta">
+                  <span class="person-focus"><strong class="visually-hidden">Research </strong>Exploring</span>
+                  <span class="degree">BAS Art &amp; Tech, <span class="keep">Sogang Univ., exp. 28.02</span></span>
+                  <div class="period-list"><span>Intern 26.08–</span></div>
+                </div></li>
             </ul>
           </div>
           <div class="people-group alumni-group">
             <div class="group-heading">
               <h3>Alumni</h3>
               <span>5</span>
+              <span class="landing-key" aria-hidden="true">→ First landing</span>
             </div>
             <ul class="roster-list">
-              <li><a href="https://www.linkedin.com/in/elena-kuular/?originalSubdomain=kr" target="_blank" rel="noreferrer">Elena Kuular</a><div class="roster-meta"><div class="period-list"><span>MS 25.10-26.08</span><span>Intern 25.04-25.09</span></div><div class="person-badges"><span class="person-highlight">GKS Scholarship</span></div><span>BS Econ, Moscow State Univ.</span><span><strong>Next:</strong> Allmytour, AI Engineer</span></div></li>
-              <li><a href="https://sites.google.com/view/yejin-c-kim/" target="_blank" rel="noreferrer">Yejin Kim</a><div class="roster-meta"><div class="period-list"><span>MS 24.03-26.02</span><span>Intern 23.02-24.02</span></div><div class="person-badges"><span class="person-highlight">Smilegate DHE Scholarship</span><span class="person-highlight">Sogang Albatross Fellowship</span></div><span>BS CSE, Sogang Univ.</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.01-25.02)</span><span><strong>Next:</strong> KAIST AI, Research Intern</span></div></li>
-              <li><a href="https://sites.google.com/view/hyoseokim" target="_blank" rel="noreferrer">Hyo Seo Kim</a><div class="roster-meta"><div class="period-list"><span>MS 22.09-25.08</span></div><span>BS Econ &amp; CSE, Sogang Univ.</span><span class="person-activity">Visiting Researcher, Michigan State Univ. (24.10-25.04)</span><span class="person-activity">Research Intern, NAVER AI Lab (24.07-24.10)</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (23.07-23.08)</span><span><strong>Next:</strong> Illinois Tech, PhD student</span></div></li>
-              <li><a href="https://sites.google.com/view/dobaek" target="_blank" rel="noreferrer">Doyeol Baek</a><div class="roster-meta"><div class="period-list"><span>MS 22.09-24.08</span><span>Intern 22.01-22.08</span></div><div class="person-badges"><span class="person-highlight">Smilegate DHE Scholarship</span></div><span>BS CSE, Sogang Univ.</span><span><strong>Next:</strong> Samsung Electronics, SWE</span></div></li>
-              <li><a href="https://sites.google.com/view/junyongkang/home" target="_blank" rel="noreferrer">Junyong Kang</a><div class="roster-meta"><div class="period-list"><span>Intern 21.12-23.03</span></div><div class="person-badges"><span class="person-highlight">Valedictorian (College of Engineering)</span></div><span>BS CSE, Sogang Univ.</span><span><strong>Next:</strong> KAIST AI, MS student</span></div></li>
+              <li><a href="https://www.linkedin.com/in/elena-kuular/?originalSubdomain=kr" target="_blank" rel="noreferrer">Elena Kuular</a><div class="roster-meta">
+                  <span class="person-focus"><strong>First landing:</strong> Allmytour, AI Engineer</span>
+                  <div class="person-badges"><span class="person-highlight">GKS Scholarship</span></div><span>BS Econ, Moscow State Univ.</span>
+                  <div class="period-list"><span>MS 25.10–26.08</span><span>Intern 25.04–25.09</span></div>
+                </div></li>
+              <li><a href="https://sites.google.com/view/yejin-c-kim/" target="_blank" rel="noreferrer">Yejin Kim</a><div class="roster-meta">
+                  <span class="person-focus"><strong>First landing:</strong> KAIST AI, Research Intern</span>
+                  <div class="person-badges"><span class="person-highlight">Smilegate DHE Scholarship</span><span class="person-highlight">Sogang Albatross Fellowship</span></div><span>BS CSE, <span class="keep">Sogang Univ.</span></span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (25.01-25.02)</span>
+                  <div class="period-list"><span>MS 24.03–26.02</span><span>Intern 23.02–24.02</span></div>
+                </div></li>
+              <li><a href="https://sites.google.com/view/hyoseokim" target="_blank" rel="noreferrer">Hyo Seo Kim</a><div class="roster-meta">
+                  <span class="person-focus"><strong>First landing:</strong> Illinois Tech, PhD student</span>
+                  <span>BS Econ &amp; CSE, <span class="keep">Sogang Univ.</span></span><span class="person-activity">Visiting Researcher, Michigan State Univ. (24.10-25.04)</span><span class="person-activity">Research Intern, NAVER AI Lab (24.07-24.10)</span><span class="person-activity">Visiting Researcher, Univ. of Tübingen (23.07-23.08)</span>
+                  <div class="period-list"><span>MS 22.09–25.08</span></div>
+                </div></li>
+              <li><a href="https://sites.google.com/view/dobaek" target="_blank" rel="noreferrer">Doyeol Baek</a><div class="roster-meta">
+                  <span class="person-focus"><strong>First landing:</strong> Samsung Electronics, AI Engineer</span>
+                  <div class="person-badges"><span class="person-highlight">Smilegate DHE Scholarship</span></div><span>BS CSE, <span class="keep">Sogang Univ.</span></span>
+                  <div class="period-list"><span>MS 22.09–24.08</span><span>Intern 22.01–22.08</span></div>
+                </div></li>
+              <li><a href="https://sites.google.com/view/junyongkang/home" target="_blank" rel="noreferrer">Junyong Kang</a><div class="roster-meta">
+                  <span class="person-focus"><strong>First landing:</strong> KAIST AI, MS student</span>
+                  <div class="person-badges"><span class="person-highlight">Valedictorian (College of Engineering)</span></div><span>BS CSE, <span class="keep">Sogang Univ.</span></span>
+                  <div class="period-list"><span>Intern 21.12–23.03</span></div>
+                </div></li>
             </ul>
           </div>
         </div>
@@ -266,13 +333,13 @@
         <div>
         <p class="visit-summary" id="visit-summary" hidden></p>
         <ul class="visit-list" id="visit-list">
-          <li data-short="Princeton"><div class="visit-place"><strong>Princeton Univ.</strong><span>Hosted by <a href="https://www.cs.princeton.edu/~olgarus/" target="_blank" rel="noreferrer">Prof. Olga Russakovsky</a></span></div><ul class="visit-people"><li>Yeji <span>27.03–07</span></li></ul></li>
-          <li data-short="Johns Hopkins"><div class="visit-place"><strong>Johns Hopkins Univ.</strong><span>Hosted by <a href="https://j-min.io/" target="_blank" rel="noreferrer">Prof. Jaemin Cho</a></span></div><ul class="visit-people"><li>Minyoung <span>26.08–11</span></li></ul></li>
-          <li data-short="UBC"><div class="visit-place"><strong>Univ. of British Columbia</strong><span>Hosted by <a href="https://www.cs.ubc.ca/people/cristina-conati" target="_blank" rel="noreferrer">Prof. Cristina Conati</a></span></div><ul class="visit-people"><li>Jimin <span>26.08–11</span></li></ul></li>
-          <li data-short="Tübingen"><div class="visit-place"><strong>Univ. of Tübingen</strong><span>Hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a> (with <a href="https://www.eml-munich.de/" target="_blank" rel="noreferrer">Prof. Zeynep Akata</a> in 2023)</span></div><ul class="visit-people"><li>Dongjun <span>25.05–07</span></li><li>Yeji <span>25.01–02</span></li><li>Yejin <span>25.01–02</span></li><li>Hyo Seo <span>23.07–08</span></li><li>Minyoung <span>25.01–02, 23.07–08</span></li></ul></li>
-          <li data-short="NAVER AI Lab"><div class="visit-place"><strong>NAVER AI Lab</strong><span>Research internship</span></div><ul class="visit-people"><li>Yeji <span>25.09–26.02</span></li><li>Hyo Seo <span>24.07–10</span></li></ul></li>
-          <li data-short="Michigan State"><div class="visit-place"><strong>Michigan State Univ.</strong><span>Hosted by <a href="https://lsjxjtu.github.io/" target="_blank" rel="noreferrer">Prof. Sijia Liu</a></span></div><ul class="visit-people"><li>Hyo Seo <span>24.10–25.04</span></li></ul></li>
-          <li data-short="CMU"><div class="visit-place"><strong>Carnegie Mellon Univ.</strong><span>IITP AI Intensive Education Program</span></div><ul class="visit-people"><li>Dongjun <span>24.09–25.02</span></li></ul></li>
+          <li data-short="Princeton"><div class="visit-place"><strong>Princeton Univ.</strong><span>Hosted by <a href="https://www.cs.princeton.edu/~olgarus/" target="_blank" rel="noreferrer">Prof. Olga Russakovsky</a></span></div><ul class="visit-people"><li>Yeji <span>27.03-07</span></li></ul></li>
+          <li data-short="Johns Hopkins"><div class="visit-place"><strong>Johns Hopkins Univ.</strong><span>Hosted by <a href="https://j-min.io/" target="_blank" rel="noreferrer">Prof. Jaemin Cho</a></span></div><ul class="visit-people"><li>Minyoung <span>26.08-11</span></li></ul></li>
+          <li data-short="UBC"><div class="visit-place"><strong>Univ. of British Columbia</strong><span>Hosted by <a href="https://www.cs.ubc.ca/people/cristina-conati" target="_blank" rel="noreferrer">Prof. Cristina Conati</a></span></div><ul class="visit-people"><li>Jimin <span>26.08-11</span></li></ul></li>
+          <li data-short="Tübingen"><div class="visit-place"><strong>Univ. of Tübingen</strong><span>Hosted by <a href="https://seongjoonoh.com/" target="_blank" rel="noreferrer">Prof. Seong Joon Oh</a> (with <a href="https://www.eml-munich.de/" target="_blank" rel="noreferrer">Prof. Zeynep Akata</a> in 2023)</span></div><ul class="visit-people"><li>Dongjun <span>25.05-07</span></li><li>Yeji <span>25.01-02</span></li><li>Yejin <span>25.01-02</span></li><li>Hyo Seo <span>23.07-08</span></li><li>Minyoung <span>25.01-02, 23.07-08</span></li></ul></li>
+          <li data-short="NAVER AI Lab"><div class="visit-place"><strong>NAVER AI Lab</strong><span>Research internship</span></div><ul class="visit-people"><li>Yeji <span>25.09-26.02</span></li><li>Hyo Seo <span>24.07-10</span></li></ul></li>
+          <li data-short="Michigan State"><div class="visit-place"><strong>Michigan State Univ.</strong><span>Hosted by <a href="https://lsjxjtu.github.io/" target="_blank" rel="noreferrer">Prof. Sijia Liu</a></span></div><ul class="visit-people"><li>Hyo Seo <span>24.10-25.04</span></li></ul></li>
+          <li data-short="CMU"><div class="visit-place"><strong>Carnegie Mellon Univ.</strong><span>IITP AI Intensive Education Program</span></div><ul class="visit-people"><li>Dongjun <span>24.09-25.02</span></li></ul></li>
         </ul>
         <button type="button" class="toggle-list" id="visit-toggle" aria-expanded="false" hidden>Show details</button>
         </div>
@@ -284,7 +351,7 @@
         </div>
         <div>
         <div class="pub-toolbar">
-          <div class="pub-filters" id="pub-filters" role="group" aria-label="Filter publications by type">
+          <div class="pub-filters" id="pub-filters" hidden role="group" aria-label="Filter publications by type">
             <button type="button" class="pub-filter is-active" data-filter="selected" aria-pressed="true">Selected</button>
             <button type="button" class="pub-filter" data-filter="all" aria-pressed="false">All</button>
             <button type="button" class="pub-filter" data-filter="J" aria-pressed="false">Journal</button>
@@ -294,48 +361,48 @@
           <p class="pub-legend">* co-first, ^ co-corresponding</p>
         </div>
         <div class="publication-list" id="publication-list">
-          <article class="pub"><span>C21</span><div><h3><a href="https://aclanthology.org/2026.aacl-short.42.pdf" target="_blank" rel="noreferrer">Mitigating Cross-Image Information Leakage in Multi-Image Understanding with Large Vision-Language Models</a></h3><p><span class="lab">Yeji Park</span>, <span class="lab">Minyoung Lee</span>, Sanghyuk Chun, <strong class="pi">Junsuk Choe</strong></p><p class="venue">AACL-IJCNLP 2026.</p><p class="pub-links"><a href="https://github.com/yejipark-m/FOCUS" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>W7</span><div><h3><a href="https://openreview.net/forum?id=Urnkawsb3P" target="_blank" rel="noreferrer">Alignment-aware Data Selection for Unlearning in Contrastive Vision-Language Models</a></h3><p><span class="lab">Dongjun Hwang</span>, <span class="lab">Yejin Kim</span>, <span class="lab">Beomyun Kwon</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICML 2026 Workshop on the Impact of Memorization on Trustworthy Foundation Models.</p></div></article>
-          <article class="pub"><span>W6</span><div><h3><a href="https://openreview.net/forum?id=xrwkOUb8kp" target="_blank" rel="noreferrer">Behavioral Proxy Conditioning for Financial Stress Scenario Generation with a Pretrained Diffusion Model</a></h3><p><span class="lab">Elena Kuular</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICML 2026 Workshop on Foundation Models for Structured Data.</p></div></article>
-          <article class="pub"><span>W5</span><div><h3><a href="https://openreview.net/forum?id=8Fed53Xuin" target="_blank" rel="noreferrer">EvoVLM: Multimodal Evolutionary Feedback for Visual Symbolic Regression</a></h3><p>Hyejin Lee, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICML 2026 Workshop on AI for Science.</p></div></article>
-          <article class="pub"><span>C20</span><div><h3>RARR: Real-time Attention-Driven Rain Removal with Hierarchical Scale-aware Efficient Network</h3><p>Seungho Eum, Ihjoon Cho, Jeonghyeon Kim, <strong class="pi">Junsuk Choe^</strong>, Unsang Park^</p><p class="venue">ICPR 2026.</p></div></article>
-          <article class="pub"><span>C19</span><div><h3><a href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Woo_Training-Free_Uncertainty-guided_Logit_Adjustment_for_Few-Shot_Class-Incremental_Learning_CVPRF_2026_paper.pdf" target="_blank" rel="noreferrer">Training-Free Uncertainty-guided Logit Adjustment for Few-Shot Class-Incremental Learning</a></h3><p>Sungwon Woo, <span class="lab">Dongjun Hwang</span>, Shiwon Kim, <strong class="pi">Junsuk Choe</strong>, Jongho Nang</p><p class="venue">CVPR 2026 Findings.</p><p class="pub-links"><a href="https://github.com/sungwon-woo/ULA" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>W4</span><div><h3><a href="https://openreview.net/forum?id=zHwLO06Kn3" target="_blank" rel="noreferrer">Grounding the "Not": Symbolic Representation of Negation for Logical Reasoning in VLMs</a></h3><p>Inha Kang, Seonho Lee, Jiho Choi, <strong class="pi">Junsuk Choe</strong>, Hyunjung Shim</p><p class="venue">ICLR 2026 Workshop on Logical Reasoning of Large Language Models.</p></div></article>
-          <article class="pub"><span>C18</span><div><h3><a href="https://openreview.net/forum?id=7QFf05KrOm" target="_blank" rel="noreferrer">Enhancing Multi-Image Understanding through Delimiter Token Scaling</a></h3><p><span class="lab">Minyoung Lee</span>, <span class="lab">Yeji Park</span>, <span class="lab">Dongjun Hwang</span>, <span class="lab">Yejin Kim</span>, Seong Joon Oh, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICLR 2026.</p><p class="pub-links"><a href="https://github.com/MYMY-young/DelimScaling" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C17</span><div><h3><a href="https://openreview.net/forum?id=hFzrP5mw24" target="_blank" rel="noreferrer">What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging</a></h3><p>Inha Kang, Youngsun Lim, Seonho Lee, Jiho Choi, <strong class="pi">Junsuk Choe</strong>, Hyunjung Shim</p><p class="venue">ICLR 2026.</p></div></article>
-          <article class="pub"><span>C16</span><div><h3><a href="https://openreview.net/forum?id=y8Hv7EdcRF" target="_blank" rel="noreferrer">OVS Meets Continual Learning: Towards Sustainable Open-Vocabulary Segmentation</a></h3><p><span class="lab">Dongjun Hwang</span>, <span class="lab">Yejin Kim</span>, <span class="lab">Minyoung Lee</span>, Seong Joon Oh, <strong class="pi">Junsuk Choe</strong></p><p class="venue">NeurIPS 2025.</p><p class="pub-links"><a href="https://github.com/dongjunhwang/ConOVS" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C15</span><div><h3><a href="https://arxiv.org/abs/2508.21300" target="_blank" rel="noreferrer">Improving Fisher Information Estimation and Efficiency for LoRA-based LLM Unlearning</a></h3><p><span class="lab">Yejin Kim*</span>, Eunwon Kim*, Buru Chang^, <strong class="pi">Junsuk Choe^</strong></p><p class="venue">COLM 2025.</p><p class="pub-links"><a href="https://github.com/kyj93790/VILA" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>W3</span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Kim_LMLT__Low-to-high_Multi-Level_Vision_Transformer_for_Lightweight_Image_Super-Resolution_ICCVW_2025_paper.html" target="_blank" rel="noreferrer">LMLT: Low-to-high Multi-Level Vision Transformer for Lightweight Image Super-Resolution</a></h3><p>Jeongsoo Kim, Jongho Nang, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICCV 2025 Workshop on Advances in Image Manipulation.</p><p class="pub-links"><a href="https://github.com/jwgdmkj/LMLT" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>J12</span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S092523122501166X" target="_blank" rel="noreferrer">Small Object Matters in Weakly Supervised Object Localization</a></h3><p><span class="lab">Dongjun Hwang</span>, Seong Joon Oh, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Neurocomputing, 2025.</p></div></article>
-          <article class="pub"><span>C14</span><div><h3><a href="https://arxiv.org/abs/2410.05583" target="_blank" rel="noreferrer">NegMerge: Sign-Consensual Weight Merging for Machine Unlearning</a></h3><p><span class="lab">Hyo Seo Kim</span>, Dongyoon Han^, <strong class="pi">Junsuk Choe^</strong></p><p class="venue">ICML 2025.</p><p class="pub-links"><a href="https://github.com/naver-ai/negmerge" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>J11</span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S016786552500056X" target="_blank" rel="noreferrer">VHOIP: Video-based Human-Object Interaction recognition with CLIP Prior knowledge</a></h3><p><span class="lab">Doyeol Baek</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
-          <article class="pub"><span>J10</span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865525000121" target="_blank" rel="noreferrer">Fog-Free Training for Foggy Scene Understanding</a></h3><p><span class="lab">Minyoung Lee</span>, Kyungwoo Song, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
-          <article class="pub"><span>J9</span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0167865524003714" target="_blank" rel="noreferrer">Curriculum Learning with Class-label Composition for Weakly Supervised Semantic Segmentation</a></h3><p><span class="lab">Dongjun Hwang</span>, <span class="lab">Hyoseo Kim</span>, <span class="lab">Doyeol Baek</span>, Hyunbin Kim, Inhye Kye, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
-          <article class="pub"><span>C13</span><div><h3><a href="https://arxiv.org/abs/2408.13906" target="_blank" rel="noreferrer">ConVis: Contrastive Decoding with Hallucination Visualization for Mitigating Hallucinations in Multimodal Large Language Models</a></h3><p><span class="lab">Yeji Park*</span>, Deokyeong Lee*, <strong class="pi">Junsuk Choe^</strong>, Buru Chang^</p><p class="venue">AAAI 2025.</p><p class="pub-links"><a href="https://github.com/yejipark-m/ConVis" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>J8</span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865524003246" target="_blank" rel="noreferrer">Improving ViT Interpretability with Patch-level Mask Prediction</a></h3><p><span class="lab">Junyong Kang</span>, Byeongho Heo, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
-          <article class="pub"><span>J7</span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320324005892" target="_blank" rel="noreferrer">Discovering an Inference Recipe for Weakly-Supervised Object Localization</a></h3><p>Sanghuk Lee*, Cheolhyun Mun*, Youngjung Uh, <strong class="pi">Junsuk Choe</strong>, Hyeran Byun</p><p class="venue">Pattern Recognition, 2024.</p></div></article>
-          <article class="pub"><span>J6</span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865524001077" target="_blank" rel="noreferrer">Weakly-supervised Incremental learning for Semantic segmentation with Class Hierarchy</a></h3><p><span class="lab">Hyoseo Kim</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2024.</p></div></article>
-          <article class="pub"><span>C12</span><div><h3><a href="https://arxiv.org/abs/2312.13646" target="_blank" rel="noreferrer">Weakly Supervised Semantic Segmentation for Driving Scenes</a></h3><p>Dongseob Kim*, Seungho Lee*, <strong class="pi">Junsuk Choe</strong>, Hyunjung Shim</p><p class="venue">AAAI 2024.</p><p class="pub-links"><a href="https://github.com/k0u-id/CARB" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C11</span><div><h3><a href="https://openaccess.thecvf.com/content/WACV2024/papers/Mun_Small_Objects_Matters_in_Weakly-Supervised_Semantic_Segmentation_WACV_2024_paper.pdf" target="_blank" rel="noreferrer">Small Objects Matters in Weakly-supervised Semantic Segmentation</a></h3><p>Cheolhyun Mun*, Sanghuk Lee*, Youngjung Uh, <strong class="pi">Junsuk Choe</strong>, Hyeran Byun</p><p class="venue">WACV 2024.</p></div></article>
-          <article class="pub"><span>C10</span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Han_Neglected_Free_Lunch_-_Learning_Image_Classifiers_Using_Annotation_Byproducts_ICCV_2023_paper.pdf" target="_blank" rel="noreferrer">Neglected Free Lunch - Learning Image Classifiers Using Annotation Byproducts</a></h3><p>Dongyoon Han*, <strong class="pi">Junsuk Choe*</strong>, Seonghyeok Chun, John Chung, Minsuk Chang, Sangdoo Yun, Jean Song, Seong Joon Oh</p><p class="venue">ICCV 2023.</p><p class="pub-links"><a href="https://github.com/naver-ai/NeglectedFreeLunch" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>J5</span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865523000831" target="_blank" rel="noreferrer">Entropy Regularization for Weakly Supervised Object Localization</a></h3><p><span class="lab">Dongjun Hwang</span>, Jung-Woo Ha, Hyunjung Shim, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2023.</p></div></article>
-          <article class="pub"><span>J4</span><div><h3><a href="https://ieeexplore.ieee.org/document/9762560/" target="_blank" rel="noreferrer">Evaluation for Weakly Supervised Object Localization: Protocol, Metrics, and Datasets</a></h3><p><strong class="pi">Junsuk Choe*</strong>, Seong Joon Oh*, Sanghyuk Chun, Seungho Lee, Zeynep Akata, Hyunjung Shim</p><p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023.</p><p class="pub-links"><a href="https://arxiv.org/abs/2007.04178" target="_blank" rel="noreferrer">arxiv</a><a href="https://github.com/clovaai/wsolevaluation" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C9</span><div><h3><a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Lee_Weakly_Supervised_Semantic_Segmentation_Using_Out-of-Distribution_Data_CVPR_2022_paper.pdf" target="_blank" rel="noreferrer">Weakly Supervised Semantic Segmentation using Out-of-Distribution Data</a></h3><p>Jungbeom Lee, Seong Joon Oh, Sangdoo Yun, <strong class="pi">Junsuk Choe</strong>, Eunji Kim, Sungroh Yoon</p><p class="venue">CVPR 2022.</p><p class="pub-links"><a href="https://github.com/naver-ai/w-ood" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>J3</span><div><h3><a href="https://ieeexplore.ieee.org/document/9105077" target="_blank" rel="noreferrer">Attention-based Dropout Layer for Weakly Supervised Single Object Localization and Semantic Segmentation</a></h3><p><strong class="pi">Junsuk Choe*</strong>, Seungho Lee*, Hyunjung Shim</p><p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence, 2021.</p><p class="pub-links"><a href="https://github.com/junsukchoe/ADL" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C8</span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Kim_Keep_CALM_and_Improve_Visual_Feature_Attribution_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Keep CALM and Improve Visual Feature Attribution</a></h3><p>Jae Myung Kim*, <strong class="pi">Junsuk Choe*</strong>, Zeynep Akata, Seong Joon Oh</p><p class="venue">ICCV 2021.</p><p class="pub-links"><a href="https://github.com/naver-ai/calm" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C7</span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Kim_Normalization_Matters_in_Weakly_Supervised_Object_Localization_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Normalization Matters in Weakly Supervised Object Localization</a></h3><p>Jeesoo Kim, <strong class="pi">Junsuk Choe</strong>, Sangdoo Yun, Nojun Kwak</p><p class="venue">ICCV 2021.</p><p class="pub-links"><a href="https://github.com/GenDisc/IVR" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C6</span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Ki_Contrastive_Attention_Maps_for_Self-Supervised_Co-Localization_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Contrastive Attention Maps for Self-supervised Co-localization</a></h3><p>Minsong Ki, Youngjung Uh, <strong class="pi">Junsuk Choe</strong>, Hyeran Byun</p><p class="venue">ICCV 2021.</p></div></article>
-          <article class="pub"><span>C5</span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Heo_Rethinking_Spatial_Dimensions_of_Vision_Transformers_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Rethinking Spatial Dimensions of Vision Transformers</a></h3><p>Byeongho Heo, Sangdoo Yun, Dongyoon Han, Sanghyuk Chun, <strong class="pi">Junsuk Choe</strong>, Seong Joon Oh</p><p class="venue">ICCV 2021.</p><p class="pub-links"><a href="https://github.com/naver-ai/pit" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>J2</span><div><h3><a href="https://doi.org/10.1016/j.patcog.2021.107949" target="_blank" rel="noreferrer">Region-based Dropout with Attention Prior for Weakly Supervised Object Localization</a></h3><p><strong class="pi">Junsuk Choe</strong>, Dongyoon Han, Sangdoo Yun, Jung-Woo Ha, Seong Joon Oh, Hyunjung Shim</p><p class="venue">Pattern Recognition, 2021.</p></div></article>
-          <article class="pub"><span>C4</span><div><h3><a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Yun_Re-Labeling_ImageNet_From_Single_to_Multi-Labels_From_Global_to_Localized_CVPR_2021_paper.pdf" target="_blank" rel="noreferrer">Re-labeling ImageNet: from Single to Multi-Labels, from Global to Localized Labels</a></h3><p>Sangdoo Yun, Seong Joon Oh, Byeongho Heo, Dongyoon Han, <strong class="pi">Junsuk Choe</strong>, Sanghyuk Chun</p><p class="venue">CVPR 2021.</p><p class="pub-links"><a href="https://github.com/naver-ai/relabel_imagenet" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C3</span><div><h3><a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Choe_Evaluating_Weakly_Supervised_Object_Localization_Methods_Right_CVPR_2020_paper.pdf" target="_blank" rel="noreferrer">Evaluating Weakly Supervised Object Localization Methods Right</a></h3><p><strong class="pi">Junsuk Choe*</strong>, Seong Joon Oh*, Seungho Lee, Sanghyuk Chun, Zeynep Akata, Hyunjung Shim</p><p class="venue">CVPR 2020.</p><p class="pub-links"><a href="https://github.com/clovaai/wsolevaluation" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C2</span><div><h3><a href="https://openaccess.thecvf.com/content_ICCV_2019/html/Yun_CutMix_Regularization_Strategy_to_Train_Strong_Classifiers_With_Localizable_Features_ICCV_2019_paper.html" target="_blank" rel="noreferrer">CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features</a></h3><p>Sangdoo Yun, Dongyoon Han, Seong Joon Oh, Sanghyuk Chun, <strong class="pi">Junsuk Choe</strong>, Youngjoon Yoo</p><p class="venue">ICCV 2019. Oral presentation.</p><p class="pub-links"><a href="https://github.com/clovaai/CutMix-PyTorch" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>C1</span><div><h3><a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Choe_Attention-Based_Dropout_Layer_for_Weakly_Supervised_Object_Localization_CVPR_2019_paper.pdf" target="_blank" rel="noreferrer">Attention-based Dropout Layer for Weakly Supervised Object Localization</a></h3><p><strong class="pi">Junsuk Choe</strong>, Hyunjung Shim</p><p class="venue">CVPR 2019. Oral presentation.</p><p class="pub-links"><a href="https://github.com/junsukchoe/ADL" target="_blank" rel="noreferrer">code</a></p></div></article>
-          <article class="pub"><span>W2</span><div><h3><a href="https://arxiv.org/abs/2003.03879" target="_blank" rel="noreferrer">An Empirical Evaluation on Robustness and Uncertainty of Regularization Methods</a></h3><p>Sanghyuk Chun, Seong Joon Oh, Sangdoo Yun, Dongyoon Han, <strong class="pi">Junsuk Choe</strong>, Youngjoon Yoo</p><p class="venue">ICML 2019 Workshop on Uncertainty & Robustness in Deep Learning.</p></div></article>
-          <article class="pub"><span>J1</span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0020025518300719" target="_blank" rel="noreferrer">Robust approach to inverse lighting using RGB-D images</a></h3><p><strong class="pi">Junsuk Choe</strong>, Hyunjung Shim</p><p class="venue">Information Sciences, 2018.</p></div></article>
-          <article class="pub"><span>W1</span><div><h3><a href="https://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w27/Choe_Face_Generation_for_ICCV_2017_paper.pdf" target="_blank" rel="noreferrer">Face generation for low-shot learning using generative adversarial networks</a></h3><p><strong class="pi">Junsuk Choe*</strong>, Song Park*, Kyungmin Kim*, Joo Hyun Park*, Dongseob Kim*, Hyunjung Shim</p><p class="venue">ICCV 2017 Workshop on MS-Celeb-1M Challenge. Oral presentation.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C21">C21</data></span><div><h3><a href="https://aclanthology.org/2026.aacl-short.42.pdf" target="_blank" rel="noreferrer">Mitigating <span class="keep">Cross-Image</span> Information Leakage in <span class="keep">Multi-Image</span> Understanding with Large <span class="keep">Vision-Language</span> Models</a></h3><p><span class="lab">Yeji Park</span>, <span class="lab">Minyoung Lee</span>, <span>Sanghyuk Chun</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">AACL-IJCNLP 2026.</p><p class="pub-links"><a href="https://github.com/yejipark-m/FOCUS" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W7">W7</data></span><div><h3><a href="https://openreview.net/forum?id=Urnkawsb3P" target="_blank" rel="noreferrer"><span class="keep">Alignment-aware</span> Data Selection for Unlearning in Contrastive <span class="keep">Vision-Language</span> Models</a></h3><p><span class="lab">Dongjun Hwang</span>, <span class="lab">Yejin Kim</span>, <span class="lab">Beomyun Kwon</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICML 2026 Workshop on the Impact of Memorization on Trustworthy Foundation Models.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W6">W6</data></span><div><h3><a href="https://openreview.net/forum?id=xrwkOUb8kp" target="_blank" rel="noreferrer">Behavioral Proxy Conditioning for Financial Stress Scenario Generation with a Pretrained Diffusion Model</a></h3><p><span class="lab">Elena Kuular</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICML 2026 Workshop on Foundation Models for Structured Data.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W5">W5</data></span><div><h3><a href="https://openreview.net/forum?id=8Fed53Xuin" target="_blank" rel="noreferrer">EvoVLM: Multimodal Evolutionary Feedback for Visual Symbolic Regression</a></h3><p><span>Hyejin Lee</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICML 2026 Workshop on AI for Science.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C20">C20</data></span><div><h3>RARR: <span class="keep">Real-time</span> <span class="keep">Attention-Driven</span> Rain Removal with Hierarchical <span class="keep">Scale-aware</span> Efficient Network</h3><p><span>Seungho Eum</span>, <span>Ihjoon Cho</span>, <span>Jeonghyeon Kim</span>, <strong class="pi">Junsuk Choe^</strong>, <span>Unsang Park^</span></p><p class="venue">ICPR 2026.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C19">C19</data></span><div><h3><a href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Woo_Training-Free_Uncertainty-guided_Logit_Adjustment_for_Few-Shot_Class-Incremental_Learning_CVPRF_2026_paper.pdf" target="_blank" rel="noreferrer"><span class="keep">Training-Free</span> <span class="keep">Uncertainty-guided</span> Logit Adjustment for <span class="keep">Few-Shot</span> <span class="keep">Class-Incremental</span> Learning</a></h3><p><span>Sungwon Woo</span>, <span class="lab">Dongjun Hwang</span>, <span>Shiwon Kim</span>, <strong class="pi">Junsuk Choe</strong>, <span>Jongho Nang</span></p><p class="venue">CVPR 2026 Findings.</p><p class="pub-links"><a href="https://github.com/sungwon-woo/ULA" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W4">W4</data></span><div><h3><a href="https://openreview.net/forum?id=zHwLO06Kn3" target="_blank" rel="noreferrer">Grounding the “Not”: Symbolic Representation of Negation for Logical Reasoning in VLMs</a></h3><p><span>Inha Kang</span>, <span>Seonho Lee</span>, <span>Jiho Choi</span>, <strong class="pi">Junsuk Choe</strong>, <span>Hyunjung Shim</span></p><p class="venue">ICLR 2026 Workshop on Logical Reasoning of Large Language Models.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C18">C18</data></span><div><h3><a href="https://openreview.net/forum?id=7QFf05KrOm" target="_blank" rel="noreferrer">Enhancing <span class="keep">Multi-Image</span> Understanding through Delimiter Token Scaling</a></h3><p><span class="lab">Minyoung Lee</span>, <span class="lab">Yeji Park</span>, <span class="lab">Dongjun Hwang</span>, <span class="lab">Yejin Kim</span>, <span>Seong Joon Oh</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICLR 2026.</p><p class="pub-links"><a href="https://github.com/MYMY-young/DelimScaling" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C17">C17</data></span><div><h3><a href="https://openreview.net/forum?id=hFzrP5mw24" target="_blank" rel="noreferrer">What “Not” to Detect: <span class="keep">Negation-Aware</span> VLMs via Structured Reasoning and Token Merging</a></h3><p><span>Inha Kang</span>, <span>Youngsun Lim</span>, <span>Seonho Lee</span>, <span>Jiho Choi</span>, <strong class="pi">Junsuk Choe</strong>, <span>Hyunjung Shim</span></p><p class="venue">ICLR 2026.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C16">C16</data></span><div><h3><a href="https://openreview.net/forum?id=y8Hv7EdcRF" target="_blank" rel="noreferrer">OVS Meets Continual Learning: Towards Sustainable <span class="keep">Open-Vocabulary</span> Segmentation</a></h3><p><span class="lab">Dongjun Hwang</span>, <span class="lab">Yejin Kim</span>, <span class="lab">Minyoung Lee</span>, <span>Seong Joon Oh</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">NeurIPS 2025.</p><p class="pub-links"><a href="https://github.com/dongjunhwang/ConOVS" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C15">C15</data></span><div><h3><a href="https://arxiv.org/abs/2508.21300" target="_blank" rel="noreferrer">Improving Fisher Information Estimation and Efficiency for <span class="keep">LoRA-based</span> LLM Unlearning</a></h3><p><span class="lab">Yejin Kim*</span>, <span>Eunwon Kim*</span>, <span>Buru Chang^</span>, <strong class="pi">Junsuk Choe^</strong></p><p class="venue">COLM 2025.</p><p class="pub-links"><a href="https://github.com/kyj93790/VILA" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W3">W3</data></span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Kim_LMLT__Low-to-high_Multi-Level_Vision_Transformer_for_Lightweight_Image_Super-Resolution_ICCVW_2025_paper.html" target="_blank" rel="noreferrer">LMLT: <span class="keep">Low-to-high</span> <span class="keep">Multi-Level</span> Vision Transformer for Lightweight Image <span class="keep">Super-Resolution</span></a></h3><p><span>Jeongsoo Kim</span>, <span>Jongho Nang</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">ICCV 2025 Workshop on Advances in Image Manipulation.</p><p class="pub-links"><a href="https://github.com/jwgdmkj/LMLT" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J12">J12</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S092523122501166X" target="_blank" rel="noreferrer">Small Object Matters in Weakly Supervised Object Localization</a></h3><p><span class="lab">Dongjun Hwang</span>, <span>Seong Joon Oh</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Neurocomputing, 2025.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C14">C14</data></span><div><h3><a href="https://arxiv.org/abs/2410.05583" target="_blank" rel="noreferrer">NegMerge: <span class="keep">Sign-Consensual</span> Weight Merging for Machine Unlearning</a></h3><p><span class="lab">Hyo Seo Kim</span>, <span>Dongyoon Han^</span>, <strong class="pi">Junsuk Choe^</strong></p><p class="venue">ICML 2025.</p><p class="pub-links"><a href="https://github.com/naver-ai/negmerge" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J11">J11</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S016786552500056X" target="_blank" rel="noreferrer">VHOIP: <span class="keep">Video-based</span> <span class="keep">Human-Object</span> Interaction recognition with CLIP Prior knowledge</a></h3><p><span class="lab">Doyeol Baek</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J10">J10</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865525000121" target="_blank" rel="noreferrer"><span class="keep">Fog-Free</span> Training for Foggy Scene Understanding</a></h3><p><span class="lab">Minyoung Lee</span>, <span>Kyungwoo Song</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J9">J9</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0167865524003714" target="_blank" rel="noreferrer">Curriculum Learning with <span class="keep">Class-label</span> Composition for Weakly Supervised Semantic Segmentation</a></h3><p><span class="lab">Dongjun Hwang</span>, <span class="lab">Hyoseo Kim</span>, <span class="lab">Doyeol Baek</span>, <span>Hyunbin Kim</span>, <span>Inhye Kye</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C13">C13</data></span><div><h3><a href="https://arxiv.org/abs/2408.13906" target="_blank" rel="noreferrer">ConVis: Contrastive Decoding with Hallucination Visualization for Mitigating Hallucinations in Multimodal Large Language Models</a></h3><p><span class="lab">Yeji Park*</span>, <span>Deokyeong Lee*</span>, <strong class="pi">Junsuk Choe^</strong>, <span>Buru Chang^</span></p><p class="venue">AAAI 2025.</p><p class="pub-links"><a href="https://github.com/yejipark-m/ConVis" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J8">J8</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865524003246" target="_blank" rel="noreferrer">Improving ViT Interpretability with <span class="keep">Patch-level</span> Mask Prediction</a></h3><p><span class="lab">Junyong Kang</span>, <span>Byeongho Heo</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2025.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J7">J7</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320324005892" target="_blank" rel="noreferrer">Discovering an Inference Recipe for <span class="keep">Weakly-Supervised</span> Object Localization</a></h3><p><span>Sanghuk Lee*</span>, <span>Cheolhyun Mun*</span>, <span>Youngjung Uh</span>, <strong class="pi">Junsuk Choe</strong>, <span>Hyeran Byun</span></p><p class="venue">Pattern Recognition, 2024.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J6">J6</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865524001077" target="_blank" rel="noreferrer"><span class="keep">Weakly-supervised</span> Incremental learning for Semantic segmentation with Class Hierarchy</a></h3><p><span class="lab">Hyoseo Kim</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2024.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C12">C12</data></span><div><h3><a href="https://arxiv.org/abs/2312.13646" target="_blank" rel="noreferrer">Weakly Supervised Semantic Segmentation for Driving Scenes</a></h3><p><span>Dongseob Kim*</span>, <span>Seungho Lee*</span>, <strong class="pi">Junsuk Choe</strong>, <span>Hyunjung Shim</span></p><p class="venue">AAAI 2024.</p><p class="pub-links"><a href="https://github.com/k0u-id/CARB" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C11">C11</data></span><div><h3><a href="https://openaccess.thecvf.com/content/WACV2024/papers/Mun_Small_Objects_Matters_in_Weakly-Supervised_Semantic_Segmentation_WACV_2024_paper.pdf" target="_blank" rel="noreferrer">Small Objects Matters in <span class="keep">Weakly-supervised</span> Semantic Segmentation</a></h3><p><span>Cheolhyun Mun*</span>, <span>Sanghuk Lee*</span>, <span>Youngjung Uh</span>, <strong class="pi">Junsuk Choe</strong>, <span>Hyeran Byun</span></p><p class="venue">WACV 2024.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C10">C10</data></span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Han_Neglected_Free_Lunch_-_Learning_Image_Classifiers_Using_Annotation_Byproducts_ICCV_2023_paper.pdf" target="_blank" rel="noreferrer">Neglected Free Lunch - Learning Image Classifiers Using Annotation Byproducts</a></h3><p><span>Dongyoon Han*</span>, <strong class="pi">Junsuk Choe*</strong>, <span>Seonghyeok Chun</span>, <span>John Chung</span>, <span>Minsuk Chang</span>, <span>Sangdoo Yun</span>, <span>Jean Song</span>, <span>Seong Joon Oh</span></p><p class="venue">ICCV 2023.</p><p class="pub-links"><a href="https://github.com/naver-ai/NeglectedFreeLunch" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J5">J5</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865523000831" target="_blank" rel="noreferrer">Entropy Regularization for Weakly Supervised Object Localization</a></h3><p><span class="lab">Dongjun Hwang</span>, <span>Jung-Woo Ha</span>, <span>Hyunjung Shim</span>, <strong class="pi">Junsuk Choe</strong></p><p class="venue">Pattern Recognition Letters, 2023.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J4">J4</data></span><div><h3><a href="https://ieeexplore.ieee.org/document/9762560/" target="_blank" rel="noreferrer">Evaluation for Weakly Supervised Object Localization: Protocol, Metrics, and Datasets</a></h3><p><strong class="pi">Junsuk Choe*</strong>, <span>Seong Joon Oh*</span>, <span>Sanghyuk Chun</span>, <span>Seungho Lee</span>, <span>Zeynep Akata</span>, <span>Hyunjung Shim</span></p><p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023.</p><p class="pub-links"><a href="https://arxiv.org/abs/2007.04178" target="_blank" rel="noreferrer">arxiv</a><a href="https://github.com/clovaai/wsolevaluation" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C9">C9</data></span><div><h3><a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Lee_Weakly_Supervised_Semantic_Segmentation_Using_Out-of-Distribution_Data_CVPR_2022_paper.pdf" target="_blank" rel="noreferrer">Weakly Supervised Semantic Segmentation using <span class="keep">Out-of-Distribution</span> Data</a></h3><p><span>Jungbeom Lee</span>, <span>Seong Joon Oh</span>, <span>Sangdoo Yun</span>, <strong class="pi">Junsuk Choe</strong>, <span>Eunji Kim</span>, <span>Sungroh Yoon</span></p><p class="venue">CVPR 2022.</p><p class="pub-links"><a href="https://github.com/naver-ai/w-ood" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J3">J3</data></span><div><h3><a href="https://ieeexplore.ieee.org/document/9105077" target="_blank" rel="noreferrer"><span class="keep">Attention-based</span> Dropout Layer for Weakly Supervised Single Object Localization and Semantic Segmentation</a></h3><p><strong class="pi">Junsuk Choe*</strong>, <span>Seungho Lee*</span>, <span>Hyunjung Shim</span></p><p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence, 2021.</p><p class="pub-links"><a href="https://github.com/junsukchoe/ADL" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C8">C8</data></span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Kim_Keep_CALM_and_Improve_Visual_Feature_Attribution_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Keep CALM and Improve Visual Feature Attribution</a></h3><p><span>Jae Myung Kim*</span>, <strong class="pi">Junsuk Choe*</strong>, <span>Zeynep Akata</span>, <span>Seong Joon Oh</span></p><p class="venue">ICCV 2021.</p><p class="pub-links"><a href="https://github.com/naver-ai/calm" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C7">C7</data></span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Kim_Normalization_Matters_in_Weakly_Supervised_Object_Localization_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Normalization Matters in Weakly Supervised Object Localization</a></h3><p><span>Jeesoo Kim</span>, <strong class="pi">Junsuk Choe</strong>, <span>Sangdoo Yun</span>, <span>Nojun Kwak</span></p><p class="venue">ICCV 2021.</p><p class="pub-links"><a href="https://github.com/GenDisc/IVR" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C6">C6</data></span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Ki_Contrastive_Attention_Maps_for_Self-Supervised_Co-Localization_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Contrastive Attention Maps for <span class="keep">Self-supervised</span> <span class="keep">Co-localization</span></a></h3><p><span>Minsong Ki</span>, <span>Youngjung Uh</span>, <strong class="pi">Junsuk Choe</strong>, <span>Hyeran Byun</span></p><p class="venue">ICCV 2021.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C5">C5</data></span><div><h3><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Heo_Rethinking_Spatial_Dimensions_of_Vision_Transformers_ICCV_2021_paper.pdf" target="_blank" rel="noreferrer">Rethinking Spatial Dimensions of Vision Transformers</a></h3><p><span>Byeongho Heo</span>, <span>Sangdoo Yun</span>, <span>Dongyoon Han</span>, <span>Sanghyuk Chun</span>, <strong class="pi">Junsuk Choe</strong>, <span>Seong Joon Oh</span></p><p class="venue">ICCV 2021.</p><p class="pub-links"><a href="https://github.com/naver-ai/pit" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J2">J2</data></span><div><h3><a href="https://doi.org/10.1016/j.patcog.2021.107949" target="_blank" rel="noreferrer"><span class="keep">Region-based</span> Dropout with Attention Prior for Weakly Supervised Object Localization</a></h3><p><strong class="pi">Junsuk Choe</strong>, <span>Dongyoon Han</span>, <span>Sangdoo Yun</span>, <span>Jung-Woo Ha</span>, <span>Seong Joon Oh</span>, <span>Hyunjung Shim</span></p><p class="venue">Pattern Recognition, 2021.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C4">C4</data></span><div><h3><a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Yun_Re-Labeling_ImageNet_From_Single_to_Multi-Labels_From_Global_to_Localized_CVPR_2021_paper.pdf" target="_blank" rel="noreferrer"><span class="keep">Re-labeling</span> ImageNet: from Single to <span class="keep">Multi-Labels</span>, from Global to Localized Labels</a></h3><p><span>Sangdoo Yun</span>, <span>Seong Joon Oh</span>, <span>Byeongho Heo</span>, <span>Dongyoon Han</span>, <strong class="pi">Junsuk Choe</strong>, <span>Sanghyuk Chun</span></p><p class="venue">CVPR 2021.</p><p class="pub-links"><a href="https://github.com/naver-ai/relabel_imagenet" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C3">C3</data></span><div><h3><a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Choe_Evaluating_Weakly_Supervised_Object_Localization_Methods_Right_CVPR_2020_paper.pdf" target="_blank" rel="noreferrer">Evaluating Weakly Supervised Object Localization Methods Right</a></h3><p><strong class="pi">Junsuk Choe*</strong>, <span>Seong Joon Oh*</span>, <span>Seungho Lee</span>, <span>Sanghyuk Chun</span>, <span>Zeynep Akata</span>, <span>Hyunjung Shim</span></p><p class="venue">CVPR 2020.</p><p class="pub-links"><a href="https://github.com/clovaai/wsolevaluation" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C2">C2</data></span><div><h3><a href="https://openaccess.thecvf.com/content_ICCV_2019/html/Yun_CutMix_Regularization_Strategy_to_Train_Strong_Classifiers_With_Localizable_Features_ICCV_2019_paper.html" target="_blank" rel="noreferrer">CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features</a></h3><p><span>Sangdoo Yun</span>, <span>Dongyoon Han</span>, <span>Seong Joon Oh</span>, <span>Sanghyuk Chun</span>, <strong class="pi">Junsuk Choe</strong>, <span>Youngjoon Yoo</span></p><p class="venue">ICCV 2019. Oral presentation.</p><p class="pub-links"><a href="https://github.com/clovaai/CutMix-PyTorch" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="C1">C1</data></span><div><h3><a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Choe_Attention-Based_Dropout_Layer_for_Weakly_Supervised_Object_Localization_CVPR_2019_paper.pdf" target="_blank" rel="noreferrer"><span class="keep">Attention-based</span> Dropout Layer for Weakly Supervised Object Localization</a></h3><p><strong class="pi">Junsuk Choe</strong>, <span>Hyunjung Shim</span></p><p class="venue">CVPR 2019. Oral presentation.</p><p class="pub-links"><a href="https://github.com/junsukchoe/ADL" target="_blank" rel="noreferrer">Code</a></p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W2">W2</data></span><div><h3><a href="https://arxiv.org/abs/2003.03879" target="_blank" rel="noreferrer">An Empirical Evaluation on Robustness and Uncertainty of Regularization Methods</a></h3><p><span>Sanghyuk Chun</span>, <span>Seong Joon Oh</span>, <span>Sangdoo Yun</span>, <span>Dongyoon Han</span>, <strong class="pi">Junsuk Choe</strong>, <span>Youngjoon Yoo</span></p><p class="venue">ICML 2019 Workshop on Uncertainty & Robustness in Deep Learning.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="J1">J1</data></span><div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0020025518300719" target="_blank" rel="noreferrer">Robust approach to inverse lighting using <span class="keep">RGB-D</span> images</a></h3><p><strong class="pi">Junsuk Choe</strong>, <span>Hyunjung Shim</span></p><p class="venue">Information Sciences, 2018.</p></div></article>
+          <article class="pub"><span class="pub-id"><data value="W1">W1</data></span><div><h3><a href="https://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w27/Choe_Face_Generation_for_ICCV_2017_paper.pdf" target="_blank" rel="noreferrer">Face generation for <span class="keep">low-shot</span> learning using generative adversarial networks</a></h3><p><strong class="pi">Junsuk Choe*</strong>, <span>Song Park*</span>, <span>Kyungmin Kim*</span>, <span>Joo Hyun Park*</span>, <span>Dongseob Kim*</span>, <span>Hyunjung Shim</span></p><p class="venue">ICCV 2017 Workshop on MS-Celeb-1M Challenge. Oral presentation.</p></div></article>
         </div>
-        <button type="button" class="toggle-list" id="pub-toggle">Show all publications</button>
+        <button type="button" class="toggle-list" id="pub-toggle" aria-controls="publication-list" hidden>Show all publications</button>
         </div>
       </section>
 
@@ -346,28 +413,47 @@
         <div class="activities">
           <div class="activity-row">
             <h3>Area Chair</h3>
-            <ul class="activity-list compact">
-              <li>COLM 2025-26</li>
-              <li>ICLR 2026-27</li>
-              <li>ICML 2027</li>
-              <li>NeurIPS 2026</li>
-            </ul>
+            <ol class="chair-years">
+              <li><time>2025</time>COLM</li>
+              <li><time>2026</time>COLM, ICLR, NeurIPS</li>
+              <li><time>2027</time>ICLR, ICML</li>
+            </ol>
           </div>
           <div class="activity-row">
             <h3>Reviewer</h3>
-            <ul class="activity-list compact">
-              <li><strong>Computer Vision:</strong> CVPR (Outstanding Reviewer, 2021), ICCV, ECCV, WACV, ACCV</li>
-              <li><strong>Machine Learning / AI:</strong> ICML, ICLR, NeurIPS, CoLLAs, AAAI, AISTATS, IJCAI</li>
-              <li><strong>NLP:</strong> ACL Rolling Review (Outstanding Reviewer, May 2026)</li>
-              <li><strong>Journals:</strong> IEEE PAMI, IJCV, IEEE TIP, IEEE TCSVT</li>
-            </ul>
+            <div class="reviewing">
+              <dl class="review-venues">
+                <dt>Computer Vision</dt><dd>CVPR, ICCV, ECCV, WACV, ACCV</dd>
+                <dt>Machine Learning / AI</dt><dd>ICML, ICLR, NeurIPS, CoLLAs, AAAI, AISTATS, IJCAI</dd>
+                <dt>NLP</dt><dd>ACL Rolling Review</dd>
+                <dt>Journals</dt><dd>IEEE PAMI, IJCV, IEEE TIP, IEEE TCSVT</dd>
+              </dl>
+              <div class="review-honors">
+                <h4>
+                  <svg width="21" height="25" viewBox="0 0 24 29" fill="none" aria-hidden="true">
+                    <path fill="currentColor" d="M6 16 3 28l4-2.5L10 29l2-10 2 10 3-3.5 4 2.5-3-12Z"/>
+                    <path fill="var(--bg)" stroke="currentColor" stroke-width="1.4" d="m12 1 2.7 1.3 3-.1 1.5 2.7 2.6 1.5-.1 3 1.3 2.6-2 2.3-.6 3-3 .9-2 2.1-3.4-.8-3.4.8-2-2.1-3-.9-.6-3L1 12l1.3-2.6-.1-3 2.6-1.5 1.5-2.7 3 .1Z"/>
+                    <circle cx="12" cy="10.6" r="6.7" fill="currentColor"/>
+                    <path fill="var(--bg)" d="m12 5.8 1.4 3.1 3.3.3-2.5 2.2.8 3.3-3-1.8-3 1.8.8-3.3-2.5-2.2 3.3-.3Z"/>
+                  </svg>
+                  Outstanding Reviewer
+                </h4>
+                <ul>
+                  <li>ACL Rolling Review <time datetime="2026-05">May 2026</time></li>
+                  <li>CVPR <time>2021</time></li>
+                </ul>
+              </div>
+            </div>
           </div>
           <div class="activity-row">
             <h3>Organizer</h3>
             <ul class="activity-list">
-              <li>Korean Conference on Computer Vision, <a href="https://kcvs.kr/?act=info.workshop&pseq=8" target="_blank" rel="noreferrer">2025</a>-<a href="https://kcvs.kr/?act=info.workshop&pseq=9" target="_blank" rel="noreferrer">26</a></li>
-              <li><span lang="ko">대한전자공학회 영상처리연구회 겨울학교</span>, <a href="https://www.theieie.org/board/?_0000_method=view&ncode=a002&num=1572" target="_blank" rel="noreferrer">2024</a>-<a href="https://www.theieie.org/events/?part=03&c_id=932" target="_blank" rel="noreferrer">25</a></li>
-              <li><span lang="ko">대한전자공학회 영상이해 및 영상처리연구회 합동 여름학교</span>, <a href="https://www.theieie.org/events/?tab=1&part=03&c_id=842" target="_blank" rel="noreferrer">2023</a>-<a href="https://www.theieie.org/events/?tab=1&part=03&c_id=898" target="_blank" rel="noreferrer">24</a>-<a href="https://www.theieie.org/events/?part=03&c_id=949" target="_blank" rel="noreferrer">25</a></li>
+              <li><span>Korean Conference on Computer Vision</span>
+                <span class="event-years"><a href="https://kcvs.kr/?act=info.workshop&pseq=8" target="_blank" rel="noreferrer">2025</a> <a href="https://kcvs.kr/?act=info.workshop&pseq=9" target="_blank" rel="noreferrer">2026</a></span></li>
+              <li><span lang="ko">대한전자공학회 영상처리연구회 겨울학교</span>
+                <span class="event-years"><a href="https://www.theieie.org/board/?_0000_method=view&ncode=a002&num=1572" target="_blank" rel="noreferrer">2024</a> <a href="https://www.theieie.org/events/?part=03&c_id=932" target="_blank" rel="noreferrer">2025</a></span></li>
+              <li><span lang="ko">대한전자공학회 영상이해 및 영상처리연구회 합동 여름학교</span>
+                <span class="event-years"><a href="https://www.theieie.org/events/?tab=1&part=03&c_id=842" target="_blank" rel="noreferrer">2023</a> <a href="https://www.theieie.org/events/?tab=1&part=03&c_id=898" target="_blank" rel="noreferrer">2024</a> <a href="https://www.theieie.org/events/?part=03&c_id=949" target="_blank" rel="noreferrer">2025</a></span></li>
             </ul>
           </div>
         </div>
@@ -377,21 +463,20 @@
         <div class="section-heading">
           <h2>Equipment</h2>
         </div>
-        <div>
-        <p class="section-lead">
-          Our on-premise inventory keeps growing, and we actively supplement it with cloud GPU
-          services such as RunPod for large-scale or bursty compute needs.
-        </p>
-        <ul class="roster-list">
-          <li>GPU<div class="roster-meta">
-            <span><strong>96GB:</strong> NVIDIA RTX Pro 6000 ×8</span>
-            <span><strong>48GB:</strong> A6000 ×8, RTX Pro 5000 ×2</span>
-            <span><strong>24GB:</strong> A5000 ×16, RTX 4090 ×5, RTX 3090 ×2</span>
-          </div></li>
-          <li>Robot<div class="roster-meta">
-            <span>Franka Research 3 ×1</span>
-          </div></li>
-        </ul>
+        <div class="lab-equipment">
+          <div class="inventory">
+            <p class="inventory-lead">Our lab has <strong>41 NVIDIA GPUs</strong> and a <strong class="keep">Franka Research 3</strong> robotic arm.</p>
+            <table>
+              <thead><tr><th scope="col">Memory per GPU</th><th scope="col">Model and quantity</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">96 GB</th><td><span>RTX Pro 6000 × 8</span></td></tr>
+                <tr><th scope="row">48 GB</th><td><span>A6000 × 8</span> <span>RTX Pro 5000 × 2</span></td></tr>
+                <tr><th scope="row">24 GB</th><td><span>A5000 × 16</span> <span>RTX 4090 × 5</span> <span>RTX 3090 × 2</span></td></tr>
+              </tbody>
+            </table>
+            <p class="cloud-note">For additional GPU capacity, we use cloud providers such as RunPod.</p>
+          </div>
+          <img src="assets/instruments.webp" width="1774" height="887" alt="" loading="lazy">
         </div>
       </section>
 

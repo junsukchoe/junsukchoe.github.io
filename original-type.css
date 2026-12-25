@@ -1,0 +1,55 @@
+/* The original academic page set the body at 15px with a 16px rem. */
+body { font-size: .9375rem; }
+.nav { font-size: .8rem; }
+.header-identity .lab-name { font-size: .7rem; }
+.section-heading h2, #research .section-heading h2, #people .section-heading h2 { font-size: 1.4rem; }
+.profile-links { font-size: .82rem; }
+.hero-status, .hero-status p + p, .hero-status ul { font-size: .8rem; }
+.hero-status strong { font-size: .87rem; }
+.contact a { font-size: .86rem; }
+.timeline time { font-size: .86rem; }
+.paper-authors, .paper-citation { font-size: .8rem; }
+.paper-summary { font-size: .9375rem; }
+.paper-question { font-size: 1.06rem; }
+@container papers (width > 624px) {
+  .paper-title { font-size: 1.18rem; }
+}
+.research-grid p { font-size: .9375rem; }
+.group-heading h3 { font-size: 1.08rem; }
+.group-heading span, .roster-subhead span { font-size: .76rem; }
+.roster-subhead { font-size: .8rem; }
+#people .roster-list li { font-size: 1rem; }
+#people .roster-meta { font-size: .8rem; }
+.person-focus { font-size: .85rem; }
+.alumni-group .person-focus { letter-spacing: -.01em; }
+.alumni-group .person-focus strong { font-size: .8rem; font-weight: 600; }
+.landing-key { display: none; }
+/* Share the label when the one-, two- or three-column layout gives each alumnus less than ~300px. */
+@container roster (width < 19rem) or (436px <= width < 39rem) or (660px <= width < 59rem) {
+  .landing-key { display: inline; margin-left: auto; }
+  #people .alumni-group .person-focus { font-size: .8rem; letter-spacing: -.02em; }
+  .alumni-group .person-focus strong {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .alumni-group .person-focus::before { content: "→" / ""; color: var(--muted); }
+}
+.period-list { font-size: .74rem; }
+.pub h3 { font-size: .98rem; }
+.pub p, .pub-id { font-size: .8rem; }
+.pub-links a, .toggle-list, .pub-filter { font-size: .78rem; }
+@media (min-width: 681px) {
+  .tagline { font-size: 1.18rem; }
+  .affiliation { font-size: .95rem; }
+  .contact { font-size: .8rem; }
+}
+@media (min-width: 981px) { .hero h1 { font-size: 3.2rem; } }
+@media (max-width: 680px) {
+  .lead { font-size: .9375rem; }
+  .hero-status, .hero-status p + p, .hero-status ul { font-size: .85rem; }
+  .showcase-rail h2 { font-size: clamp(1.08rem, 5.4vw, 1.4rem); }
+}

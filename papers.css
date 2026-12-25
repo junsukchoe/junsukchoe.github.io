@@ -1,0 +1,323 @@
+/* One running head for the collection; the figure and text share the full page width. */
+.showcase[hidden], .showcase [hidden] { display: none; }
+.showcase {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  padding-block: 6px var(--intro-space);
+}
+.showcase .showcase-rail {
+  position: static;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.showcase button {
+  font: inherit;
+  padding: 0;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.paper-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.paper-controls button, .showcase .paper-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line-dark);
+  border-radius: 50%;
+}
+.showcase button svg { stroke: currentColor; fill: none; stroke-width: 1.65; }
+.paper-controls button:hover, .showcase .paper-close:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.paper-position {
+  color: var(--nav-ink);
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  min-width: 42px;
+}
+.paper-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* All six papers contribute to the same rows, even the inactive slides.
+   Let the longest item in each row set its height without clipping the text. */
+#paper-slides {
+  container: papers / inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  touch-action: pan-y pinch-zoom;
+  min-width: 0;
+}
+.paper-slide {
+  grid-area: 1 / 1 / 6 / 2;
+  display: grid;
+  grid-template-columns: 43% minmax(0, 1fr);
+  grid-template-rows: subgrid;
+  column-gap: clamp(19px, 2.8cqi, 28px);
+  align-items: start;
+  min-width: 0;
+}
+.js .paper-slide[inert] {
+  visibility: hidden;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .paper-slide.is-current { animation: reveal-paper .2s ease-out; }
+  @keyframes reveal-paper { from { opacity: .28; } to { opacity: 1; } }
+}
+.showcase .paper-preview {
+  display: block;
+  width: 100%;
+  grid-area: 1 / 1 / 6 / 2;
+  align-self: center;
+  position: relative;
+  margin: 0;
+  cursor: zoom-in;
+}
+.zoom-hint {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset: 7px 7px auto auto;
+  width: 25px;
+  height: 25px;
+  background: var(--hint-bg);
+  color: var(--hint-ink);
+  border-radius: 3px;
+  font: 21px/1 var(--sans);
+}
+@media (hover: hover) and (pointer: fine) {
+  .paper-preview:not(:hover):not(:focus-visible) .zoom-hint { visibility: hidden; }
+}
+.paper-art {
+  display: flex;
+  width: 100%;
+  aspect-ratio: 480/210;
+  background: var(--surface);
+  overflow: hidden;
+}
+.paper-art img { display: block; width: 0; flex: 1; height: 100%; }
+.paper-art.with-diagram {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: 148fr 62fr;
+  background: var(--sea);
+}
+.with-diagram img { width: 100%; min-height: 0; }
+.with-diagram img:last-child { grid-column: 1 / -1; }
+.paper-body, .paper-description, .paper-meta { display: contents; }
+.paper-title {
+  grid-area: 1 / 2;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.16rem, 1.85cqi, 1.32rem);
+  letter-spacing: -.018em;
+  line-height: 1.18;
+}
+.paper-title span { display: inline-block; max-width: 100%; }
+.paper-authors {
+  grid-area: 2 / 2;
+  font-size: .86rem;
+  line-height: 1.45;
+  margin: 5px 0 0;
+  color: var(--nav-ink);
+}
+.paper-authors .lab, .paper-authors .pi {
+  font-weight: 600;
+  color: var(--ink);
+}
+.paper-question {
+  grid-area: 4 / 2;
+  margin: 14px 0 3px;
+  color: var(--ink);
+  font: italic 1.16rem/1.3 var(--question);
+}
+.paper-summary {
+  grid-area: 5 / 2;
+  margin: 0;
+  line-height: 1.46;
+  font-size: .965rem;
+}
+.paper-citation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  font-size: .86rem;
+}
+.paper-citation a { font-weight: 600; }
+.paper-venue { color: var(--nav-ink); font-weight: 500; }
+.paper-meta .paper-citation {
+  grid-area: 3 / 2;
+  margin-top: 3px;
+  line-height: 1.45;
+  gap: 5px 17px;
+}
+.paper-zoom {
+  width: min(890px, 93vw);
+  max-width: none;
+  max-height: 94dvh;
+  border: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  overscroll-behavior: contain;
+}
+.paper-zoom::backdrop { background: var(--overlay); }
+html:has(.paper-zoom[open]) { overflow-y: hidden; }
+.zoom-interior { position: relative; padding: 20px 22px 24px; }
+.showcase .paper-close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  z-index: 1;
+  background: var(--bg);
+  box-shadow: 0 1px 6px var(--shadow);
+}
+.paper-zoom h3 { font: 600 1.45rem/1.25 var(--serif); margin: 20px 0 9px; text-wrap: pretty; }
+.paper-zoom .paper-authors { font-size: .95rem; margin-bottom: 9px; }
+.paper-note { font-size: .8rem; color: var(--muted); margin: 0 0 12px; }
+.paper-example {
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  font-size: .91rem;
+  line-height: 1.52;
+}
+.paper-example p { margin: 0; text-wrap: pretty; }
+.paper-example p + p { margin-top: .45em; }
+.paper-example a { white-space: nowrap; }
+.paper-results {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  font-size: clamp(.73rem, 3.35vw, .93rem);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.paper-results caption {
+  text-align: left;
+  line-height: 1.5;
+  font-size: .88rem;
+  padding-bottom: 10px;
+}
+.paper-results caption a { white-space: nowrap; }
+.paper-results th, .paper-results td {
+  border-top: 1px solid var(--line);
+  padding: 7px 2px;
+  text-align: center;
+  line-height: 1.4;
+}
+.paper-results th { font-weight: 600; }
+.paper-results thead th { vertical-align: top; }
+.paper-results th:first-child { text-align: left; }
+.paper-results th span { display: block; color: var(--nav-ink); font-weight: 400; }
+.paper-results tbody tr:last-child { background: var(--accent-soft); font-weight: 600; }
+/* The VILA detail pairs an explanation with the benchmark breakdown. */
+@media (min-width: 860px) {
+  .paper-comparison {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 26px;
+    align-items: start;
+    margin-top: 15px;
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+  }
+  .paper-comparison .paper-example,
+  .paper-comparison .paper-results { border: none; margin: 0; padding: 0; }
+  .paper-comparison .paper-results { font-size: .86rem; }
+  .paper-comparison .paper-results caption { line-height: 1.4; }
+  .paper-zoom:has(.paper-comparison) h3 { font-size: 1.3rem; margin: 14px 0 7px; }
+}
+.paper-comparison .paper-results td { white-space: nowrap; }
+@media (max-width: 859px), (max-height: 820px) {
+  .paper-zoom:has(.paper-comparison) h3 { margin-block: 12px 5px; }
+  .paper-zoom:has(.paper-comparison) :is(.paper-authors, .paper-note) { margin-bottom: 5px; }
+  .paper-comparison .paper-results :is(th, td) { padding-block: 5px; }
+}
+@media (max-width: 859px) {
+  .paper-comparison .paper-example { margin-top: 9px; padding-top: 9px; }
+  .paper-comparison .paper-results { margin-top: 12px; }
+}
+
+/* Keep each byline with its title when only some papers wrap onto an extra line.
+   The shared outer grid still reserves the tallest slide's height. */
+@container papers (802px <= width < 1030px) {
+  .paper-slide {
+    grid-template-rows: repeat(5, max-content);
+    align-content: center;
+    column-gap: 20px;
+  }
+  .paper-title { text-wrap: pretty; }
+  .paper-question { margin-top: 10px; }
+}
+/* At intermediate widths the citation sits above the figure and explanation. */
+@container papers (624px < width < 802px) {
+  .paper-title, .paper-authors, .paper-meta .paper-citation { grid-column: 1 / -1; }
+  .paper-title { font-size: 1.28rem; align-self: stretch; align-content: center; }
+  .paper-meta .paper-citation { margin-bottom: 13px; }
+  .showcase .paper-preview { grid-row: 4 / 6; }
+  .paper-question { align-self: end; margin: 0 0 5px; font-size: 1.1rem; }
+  .paper-summary { font-size: .94rem; }
+}
+@container papers (width <= 624px) {
+  .paper-slide {
+    grid-area: 1 / 1 / 7 / 2;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .paper-title {
+    grid-area: 1 / 1;
+    align-self: stretch;
+    align-content: center;
+    font-size: clamp(1.05rem, 4.3vw, 1.36rem);
+    letter-spacing: -.02em;
+    line-height: 1.21;
+  }
+  .paper-authors {
+    grid-area: 2 / 1;
+    align-self: stretch;
+    align-content: center;
+    line-height: 1.42;
+    font-size: .83rem;
+  }
+  .paper-meta .paper-citation { grid-area: 3 / 1; margin: 2px 0 9px; }
+  .paper-meta .paper-citation a { padding-block: 4px; }
+  .showcase .paper-preview { grid-area: 4 / 1; margin: 0 0 12px; }
+  .paper-question { grid-area: 5 / 1; font-size: 1.08rem; margin-top: 0; }
+  .paper-summary { grid-area: 6 / 1; line-height: 1.5; font-size: .94rem; }
+}
+@media (max-width: 680px) {
+  .showcase { gap: 6px; padding-block: 10px 12px; }
+  .showcase .showcase-rail { gap: 2px; }
+  .showcase-rail h2 { font-size: clamp(1.25rem, 5.7vw, 1.55rem); }
+  .paper-controls { gap: 0; }
+  .zoom-interior { padding: 12px 12px 18px; }
+  .paper-zoom h3 { font-size: 1.12rem; }
+  .showcase .paper-close { top: 6px; right: 6px; }
+}
+@media (max-width: 364px) {
+  .showcase-rail h2 { font-size: clamp(1.08rem, 5.4vw, 1.19rem); }
+  .paper-slide .paper-summary { font-size: .91rem; }
+  .paper-position { min-width: 36px; }
+}
+@media print {
+  .paper-controls, .paper-zoom { display: none; }
+  .showcase { break-inside: avoid; }
+}

@@ -65,7 +65,7 @@
   var newsList = document.getElementById("news-timeline");
   var newsToggle = document.getElementById("news-toggle");
   if (newsList && newsToggle) {
-    setupCollapsible(newsList, newsToggle, 8);
+    setupCollapsible(newsList, newsToggle, 4);
   }
 
   // Visits open as one sentence naming every host, so the section stays
@@ -79,9 +79,7 @@
     var names = Array.prototype.map.call(visitList.children, function (host) {
       return host.dataset.short || host.querySelector("strong").textContent;
     });
-    // the names start on their own line, so the roll reads as one block
-    visitSummary.appendChild(document.createTextNode("Our members have conducted research visits and internships at"));
-    visitSummary.appendChild(document.createElement("br"));
+    visitSummary.appendChild(document.createTextNode("Our members’ past and planned research visits and internships span "));
     names.forEach(function (name, i) {
       if (i > 0) {
         visitSummary.appendChild(document.createTextNode(i === names.length - 1 ? ", and " : ", "));
@@ -190,5 +188,6 @@
     });
 
     render();
+    pubFilters.hidden = false;
   }
 })();

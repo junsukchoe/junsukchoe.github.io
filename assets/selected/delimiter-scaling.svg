@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 62" width="1440" height="186">
+  <title>Scale the hidden states of image delimiter tokens</title>
+  <desc>One sequence carries both pictures. Only the gold brackets marking the image boundaries are amplified.</desc>
+  <defs>
+    <g id="markers" fill="none" stroke="#ffd374">
+      <path stroke-width="5" d="M-6 10h-11v42h11M156 10h11v42h-11"/>
+      <path stroke-width="2.5" d="M-31 31h7m-5-12 6 4m-6 20 6-4M181 31h-7m5-12-6 4m6 20-6-4"/>
+    </g>
+    <g id="tokens">
+      <path fill="#8db9cc" d="M0 15h150v32H0z"/>
+      <path fill="#688e9a" d="M0 18l44 14 17-4 18 7 21-9 18 3 32-11v21H0z"/>
+      <path fill="#397a98" d="M0 34h150v13H0z"/>
+      <path fill="#fff1cc" d="M32 23l5-2 7 1 5-3 11 5H32z"/>
+      <path stroke="#bad7d4" stroke-width="1.4" d="M32 40h11m9 3h7m38-6h14m-5 5h10"/>
+    </g>
+    <path id="cuts" stroke="#143348" stroke-width="4" d="M30 14v34m30-34v34m30-34v34m30-34v34"/>
+    <g id="boat">
+      <path fill="currentColor" d="M75 18v20H63zM77 21v17h10z"/>
+      <path fill="#143348" d="M62 40h26l-4 4H66z"/>
+      <path stroke="#fff6d5" stroke-width="1.4" d="M62 40h26"/>
+    </g>
+  </defs>
+  <rect width="480" height="62" fill="#143348"/>
+  <g transform="translate(45)">
+    <use href="#tokens"/>
+    <path fill="#164445" d="M0 26l6 6 6-16 5 27 6-19 5 14 22 9H0zM138 34l12-7v8z"/>
+    <path fill="#ffebc1" d="M35 30h14v8H35z"/>
+    <path fill="#ce5130" d="M33 30l9-6 10 6z"/>
+    <use href="#boat" color="#ef4622"/>
+    <use href="#cuts"/>
+    <use href="#markers"/>
+  </g>
+  <g transform="translate(285)">
+    <use href="#tokens"/>
+    <path fill="#edb149" d="M0 15h46Q21 17 19 35v12H0zM150 15h-46q25 2 27 20v12h19z"/>
+    <path fill="#163f44" d="M96 47l5-23 5 20 6-28 5 31z"/>
+    <use href="#boat" color="#fff8db"/>
+    <use href="#cuts"/>
+    <use href="#markers"/>
+  </g>
+</svg>

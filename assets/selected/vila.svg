@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="630" viewBox="0 0 480 210">
+  <title>Which gradients does each method need to estimate importance?</title>
+  <desc>FILA computes gradients for the full model. VILA uses the two small LoRA factors. On TOFU with Llama 2-7B and a 10% forget set, FILA took 9.22 GPU hours, retraining took 2.08 and VILA took 0.36.</desc>
+  <defs>
+    <linearGradient id="leaf" x2="1" y2="0">
+      <stop stop-color="#f6d792"/><stop offset=".22" stop-color="#ffedbe"/><stop offset=".75" stop-color="#fff2cf"/><stop offset=".95" stop-color="#f3d99e"/><stop offset="1" stop-color="#d2a466"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".66" numOctaves="3" seed="18" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <g id="volumes">
+      <path fill="#492c2a" d="M0 0h260v57H0z"/>
+      <path fill="#26616c" d="M4 4h19v48H4zM80-4h11v56H80zM164-8h23v60h-23zM226 0h16v52h-16z"/>
+      <path fill="#ae5131" d="M25-3h17v55H25zM56-6h23v58H56zM119 2h11v50h-11zM189-9h14v61h-14z"/>
+      <path fill="#766744" d="M43 0h11v52H43zM93 7h10v45H93zM132 0h16v52h-16zM205-3h19v55h-19z"/>
+      <path fill="#c69956" d="M7 8h13v8H7zM29 3h10v2H29zM58 6h19v3H58zM58 13h19v2H58zM81 15h9v6h-9zM121 8h7v2h-7zM134 5h12v9h-12zM166 6h19v2h-19zM166 12h19v2h-19zM207 1h15v8h-15zM228 7h12v8h-12z"/>
+      <path fill="#281f24" d="M0 52h260v7H0z"/><path fill="#975737" d="M0 50h260v4H0z"/>
+    </g>
+    <g id="page">
+      <path fill="#632d28" d="M240 26L49 17 30 137 240 149Z"/>
+      <path fill="#b98a4e" d="M240 27Q150 10 52 20L38 132Q147 126 240 145Z"/>
+      <path d="M44 125Q143 119 238 140M42 130Q139 123 234 143" fill="none" stroke="#ffdd98" stroke-width="2"/>
+      <path fill="url(#leaf)" d="M240 19Q158-2 59 12L43 123Q148 114 240 138Z"/>
+      <path fill="none" stroke="#ce9b50" stroke-width="1" d="M64 17q93-13 168 5M65 43h160"/>
+    </g>
+    <!-- A weight matrix and the two factor shapes are schematic, not the actual rank. -->
+    <g id="full-row" fill="currentColor">
+      <rect width="10" height="9"/>
+      <rect x="12" width="10" height="9"/>
+      <rect x="24" width="10" height="9"/>
+      <rect x="36" width="10" height="9"/>
+      <rect x="48" width="10" height="9"/>
+      <rect x="60" width="10" height="9"/>
+      <rect x="72" width="10" height="9"/>
+      <rect x="84" width="10" height="9"/>
+    </g>
+    <g id="full">
+      <use href="#full-row" color="#b74527"/>
+      <use href="#full-row" y="11" color="#d66932"/>
+      <use href="#full-row" y="22" color="#c95029"/>
+      <use href="#full-row" y="33" color="#dc7b32"/>
+      <use href="#full-row" y="44" color="#b9412c"/>
+      <path fill="#882d25" d="M0 11h10v9H0zM12 33h10v9H12zM36 0h10v9H36zM60 22h10v9H60zM48 33h10v9H48zM84 44h10v9H84zM72 11h10v9H72z"/>
+      <path fill="#f09942" d="M12 0h10v9H12zM24 22h10v9H24zM48 11h10v9H48zM72 33h10v9H72zM24 44h10v9H24zM60 0h10v9H60zM84 11h10v9H84z"/>
+      <path fill="none" stroke="#653227" stroke-width="2" d="M-3-1h-4v55h4M97-1h4v55h-4"/>
+    </g>
+    <g id="factors">
+      <path fill="#126978" d="M0 0h10v9H0zM0 11h10v9H0zM0 22h10v9H0zM0 33h10v9H0zM0 44h10v9H0z"/>
+      <path fill="#3b988c" d="M0 11h10v9H0zM0 44h10v9H0z"/>
+      <path fill="none" stroke="#123849" stroke-width="2" d="M-3-1h-4v55h4M13-1h4v55h-4"/>
+      <text x="30.5" y="33" font-size="19" fill="#123849">&amp;</text>
+      <use href="#full-row" color="#126978" x="51" y="22"/>
+      <path fill="#3b988c" d="M63 22h10v9H63zM99 22h10v9H99zM123 22h10v9H123z"/>
+      <path fill="none" stroke="#123849" stroke-width="2" d="M48 19h-4v15h4M148 19h4v15h-4"/>
+    </g>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;font-weight:700;text-anchor:middle;font-variant-numeric:tabular-nums}
+      .head{font-family:Georgia,'Times New Roman',serif;font-size:22px}
+      .label{font-size:17px}
+      .hours{font-size:24px}
+    </style>
+  </defs>
+  <path fill="#213542" d="M0 0h480v155H0z"/>
+  <use href="#volumes"/><use href="#volumes" x="246"/>
+  <use href="#volumes" transform="translate(246 54) scale(-1 1)"/><use href="#volumes" x="246" y="54"/>
+  <path fill="#193141" opacity=".43" d="M0 0h480v111H0z"/>
+  <path fill="#8e4c2c" d="M0 103h480v50H0z"/>
+  <path fill="#5f3127" d="M0 109h480v40H0z"/>
+  <path fill="#3b2425" d="M13 143l76-27 376-5-22 36H10Z"/>
+  <use href="#page"/><use href="#page" transform="translate(480 0) scale(-1 1)"/>
+  <path fill="#ae3c26" d="M237 17l6 1 5 127-8-4-6 4Z"/>
+  <path stroke="#ffcf71" stroke-width="1" fill="none" d="M241 20v117"/>
+  <path fill="#153d40" d="M0 103Q1 72 23 59Q24 71 8 89Q10 55 2 46Z"/>
+  <path fill="#52845b" d="M5 103Q11 82 37 79Q30 94 5 103M12 84Q14 63 31 54Q31 69 12 84"/>
+  <path fill="#bb5531" d="M0 93h26l-5 29H0Z"/><path fill="#f0ad5b" d="M0 91h29v7H0z"/>
+  <g transform="translate(454 97) rotate(13)">
+    <path fill="#dd8637" d="M-6-48H6V35H-6Z"/><path fill="#f7c055" d="M-3-48H2V35H-3Z"/>
+    <path fill="#ffda89" d="M-6-48L0-64 6-48Z"/><path fill="#172e3c" d="M-3-56L0-64 3-56Z"/>
+    <path fill="#cf5336" d="M-6 29H6V40H-6Z"/><path fill="#e9c78e" d="M-6 24H6V32H-6Z"/>
+  </g>
+  <g fill="#893423">
+    <text class="head" x="144" y="36">FILA</text>
+    <use href="#full" x="97" y="48"/>
+    <text class="label" x="144" y="118">Model gradients</text>
+  </g>
+  <g fill="#105366">
+    <text class="head" x="336" y="36">VILA</text>
+    <use href="#factors" x="263" y="48"/>
+    <text class="label" x="336" y="118">LoRA gradients</text>
+  </g>
+  <rect width="480" height="145" filter="url(#grain)" opacity=".50" style="mix-blend-mode:soft-light"/>
+  <rect width="480" height="145" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+  <path fill="#143348" d="M0 145h480v65H0Z"/>
+  <path stroke="#456170" d="M136 155v45M244 155v45M373 155v45"/>
+  <g class="label" fill="#fff7e6">
+    <text x="68" y="172">TOFU 10%</text>
+    <text x="68" y="193" fill="#cbdde2">GPU hours</text>
+    <text x="190" y="169">FILA</text>
+    <text x="308" y="169">Retrain</text>
+    <text x="426" y="169" fill="#ffda82">VILA</text>
+  </g>
+  <g class="hours" fill="#fff7e6">
+    <text x="190" y="196">9.22</text>
+    <text x="308" y="196">2.08</text>
+    <text x="426" y="196" fill="#ffda82">0.36</text>
+  </g>
+</svg>
