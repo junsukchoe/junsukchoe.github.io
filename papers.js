@@ -354,9 +354,26 @@
     e.stopImmediatePropagation();
     swiped = false;
   }, true);
-  // A direct preview may select a paper without reordering the collection.
-  const requested = new URLSearchParams(location.search).get("paper");
-  show(Math.max(0, entries.findIndex(entry => entry.id === requested)));
+  // Randomize the opening slide only. Direct links still select a specific paper.
+  function openingIndex() {
+    if (count === 1) return 0;
+    const requested = new URLSearchParams(location.search).get("paper");
+    const target = entries.findIndex(entry => entry.id === requested);
+    if (target >= 0) return target;
+
+    const key = "mail.lastOpeningPaper";
+    try {
+      const previous = localStorage.getItem(key);
+      const choices = entries.filter(entry => entry.id !== previous);
+      const pick = choices[Math.floor(Math.random() * choices.length)];
+      localStorage.setItem(key, pick.id);
+      return entries.indexOf(pick);
+    } catch {
+      // Random selection still works if browser storage is unavailable.
+      return Math.floor(Math.random() * count);
+    }
+  }
+  show(openingIndex());
   section.classList.add("js");
   section.hidden = false;
 })();
